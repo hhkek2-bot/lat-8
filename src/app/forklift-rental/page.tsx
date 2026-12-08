@@ -1,0 +1,141 @@
+import { CtaBanner } from "@/components/CtaBanner";
+import { EquipmentDetailBlock } from "@/components/EquipmentDetailBlock";
+import { FaqSection } from "@/components/FaqSection";
+import { PageHeader } from "@/components/PageHeader";
+import { CONTACTS, SERVICE_AREAS } from "@/data/company";
+import { FORKLIFT_CATEGORIES, FORKLIFT_SELECTION_NOTE } from "@/data/equipment";
+import {
+  buildBreadcrumbJsonLd,
+  buildFaqJsonLd,
+  buildPageMetadata,
+  buildServiceJsonLd,
+} from "@/data/seo";
+import { FORKLIFT_FAQS } from "@/data/services";
+
+export const metadata = buildPageMetadata("forkliftRental");
+
+export default function ForkliftRentalPage() {
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd([
+    { name: "Home", path: "/" },
+    { name: "Forklift Rental", path: "/forklift-rental" },
+  ]);
+
+  const serviceJsonLd = buildServiceJsonLd({
+    name: "Heavy-Duty Forklift Rental in Selangor (6T–15T)",
+    serviceType: "Heavy-Duty Forklift Rental",
+    description:
+      "Daily and monthly rental of 6-tonne, 8-tonne, 10-tonne and 15-tonne heavy-duty forklifts across Selangor and the Klang Valley.",
+    path: "/forklift-rental",
+  });
+
+  const faqJsonLd = buildFaqJsonLd(FORKLIFT_FAQS);
+
+  return (
+    <>
+      <PageHeader
+        title="Heavy-Duty Forklift Rental in Selangor"
+        description="We specialise in heavy-duty forklifts above 5 tonnes—covering 6T, 8T, 10T and 15T units for daily and monthly industrial operations across Selangor and the Klang Valley."
+        breadcrumbs={[
+          { label: "Home", href: "/" },
+          { label: "Forklift Rental" },
+        ]}
+        contact={CONTACTS.forklift}
+        whatsappLabel="Enquire About Forklift Rental"
+        location="forklift_page_header"
+      />
+
+      <section className="border-b border-slate-200 bg-stone-50">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
+          <div className="flex flex-wrap items-center gap-4 text-[15px]">
+            <span className="font-semibold text-slate-700">Jump to:</span>
+            {FORKLIFT_CATEGORIES.map((unit) => (
+              <a
+                key={unit.id}
+                href={`#${unit.slug}`}
+                className="font-bold text-slate-950 underline decoration-[#DC251D] underline-offset-4 hover:text-red-700"
+              >
+                {unit.title}
+              </a>
+            ))}
+          </div>
+          <p className="text-[13px] font-medium text-slate-600">
+            Daily &amp; Monthly Rental · Transport Coordination Available
+          </p>
+        </div>
+      </section>
+
+      <section className="bg-white py-14 sm:py-16">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 gap-8 border-b border-slate-200 pb-12 md:grid-cols-3">
+            <div>
+              <h2 className="font-display text-xl font-bold text-slate-950">
+                Daily &amp; Short-Term Rental
+              </h2>
+              <p className="mt-2 text-[15px] leading-relaxed text-slate-700">
+                Suitable for container unstuffing, machine positioning, factory maintenance shutdowns
+                and one-off heavy lifting jobs.
+              </p>
+            </div>
+            <div>
+              <h2 className="font-display text-xl font-bold text-slate-950">
+                Monthly &amp; Ongoing Rental
+              </h2>
+              <p className="mt-2 text-[15px] leading-relaxed text-slate-700">
+                Consistent heavy-capacity coverage for manufacturing plants, steel yards, timber
+                depots and logistics hubs without capital outlay.
+              </p>
+            </div>
+            <div>
+              <h2 className="font-display text-xl font-bold text-slate-950">
+                Site Delivery Coordination
+              </h2>
+              <p className="mt-2 text-[15px] leading-relaxed text-slate-700">
+                Delivery and collection via our trailer and low-bed fleet across{" "}
+                {SERVICE_AREAS.primaryAreas.slice(0, 6).join(", ")} and wider Selangor.
+              </p>
+            </div>
+          </div>
+
+          <p className="mt-8 border-l-2 border-[#DC251D] pl-4 text-[15px] leading-relaxed text-slate-800">
+            <strong className="text-slate-950">Important Selection Guidance:</strong>{" "}
+            {FORKLIFT_SELECTION_NOTE} Please share your actual load weight, dimensions and required
+            lifting height when enquiring so our team can confirm the appropriate machine.
+          </p>
+
+          <div className="mt-12 space-y-12">
+            {FORKLIFT_CATEGORIES.map((unit) => (
+              <EquipmentDetailBlock key={unit.id} unit={unit} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <FaqSection
+        heading="Forklift Rental Questions"
+        intro="Direct answers on capacities, rental periods, sizing requirements and delivery coverage across Selangor and the Klang Valley."
+        items={FORKLIFT_FAQS}
+      />
+
+      <CtaBanner
+        heading="Need a 6T to 15T Forklift on Site?"
+        description="Message or call our Forklift Rental desk with your load weight, lifting height, site location and preferred dates."
+        contact={CONTACTS.forklift}
+        whatsappLabel="Enquire About Forklift Rental"
+        location="forklift_page_cta"
+      />
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+      />
+    </>
+  );
+}
