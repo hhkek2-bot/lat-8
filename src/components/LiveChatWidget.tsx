@@ -136,7 +136,6 @@ export function LiveChatWidget() {
           type="button"
           data-antbuildz-ai-open
           onClick={handleOpen}
-          aria-label={`Open ${COMPANY_INFO.webstore.aiAgentName}`}
           aria-expanded={false}
           className="group flex items-center gap-2.5 rounded-full border-2 border-[#DC251D] bg-white p-1.5 shadow-[0_14px_38px_rgba(15,23,42,0.22)] transition-transform hover:scale-[1.03] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#DC251D] sm:pr-4"
         >
