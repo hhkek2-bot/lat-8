@@ -5,6 +5,7 @@ export interface ForkliftCategory {
   slug: string;
   tonnageLabel: string;
   title: string;
+  homeSummary: string;
   shortSummary: string;
   mediaKey: MediaAssetKey;
   whatsappPreset: string;
@@ -33,6 +34,7 @@ export const FORKLIFT_CATEGORIES: ForkliftCategory[] = [
     slug: "6-ton",
     tonnageLabel: "6T",
     title: "6 Ton Forklift",
+    homeSummary: "For factory lines, pallets and mid-weight machinery.",
     shortSummary:
       "Practical entry point into heavy-duty industrial lifting for factory lines, mid-weight machinery and palletised bulk loads.",
     mediaKey: "fleet6t",
@@ -63,6 +65,7 @@ export const FORKLIFT_CATEGORIES: ForkliftCategory[] = [
     slug: "8-ton",
     tonnageLabel: "8T",
     title: "8 Ton Forklift",
+    homeSummary: "For steel, moulds and heavier factory loads.",
     shortSummary:
       "Built for heavier industrial loads where standard 5-tonne units fall short on rated capacity or load-centre margin.",
     mediaKey: "fleet8t",
@@ -93,6 +96,7 @@ export const FORKLIFT_CATEGORIES: ForkliftCategory[] = [
     slug: "10-ton",
     tonnageLabel: "10T",
     title: "10 Ton Forklift",
+    homeSummary: "For steel yards, plant moves and port cargo.",
     shortSummary:
       "High-capacity diesel forklift suited to steel yards, engineering contractors, ports and large plant relocations.",
     mediaKey: "fleet10t",
@@ -123,6 +127,7 @@ export const FORKLIFT_CATEGORIES: ForkliftCategory[] = [
     slug: "15-ton",
     tonnageLabel: "15T",
     title: "15 Ton Forklift",
+    homeSummary: "For oversized machinery and heavy industrial plant.",
     shortSummary:
       "High-tonnage heavy diesel forklift in our rental range for oversized industrial plant, heavy steel and port-linked cargo (with 16T–23T units also available upon enquiry).",
     mediaKey: "fleet15t",

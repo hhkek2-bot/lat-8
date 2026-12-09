@@ -40,7 +40,7 @@ export const MEDIA_ASSETS = {
     width: 1920,
     height: 1280,
     sourceType: "illustrative",
-    captionNote: "Illustrative warehousing view matching yard style — confirm or replace with dedicated storage bay photo if preferred.",
+    captionNote: "Illustrative storage view — replace with dedicated bay photo if preferred.",
   },
   fleet6t: {
     id: "fleet-6t",
@@ -49,7 +49,7 @@ export const MEDIA_ASSETS = {
     width: 1600,
     height: 1200,
     sourceType: "illustrative",
-    captionNote: "Illustrative 6-tonne class visual matching yard fleet — replace with specific 6T unit photo if required.",
+    captionNote: "Illustrative 6T class visual — replace with unit photo if required.",
   },
   fleet8t: {
     id: "fleet-8t",
@@ -74,7 +74,7 @@ export const MEDIA_ASSETS = {
     width: 1600,
     height: 1200,
     sourceType: "illustrative",
-    captionNote: "Illustrative 15-tonne class visual matching yard fleet — replace with specific 15T unit photo if required.",
+    captionNote: "Illustrative 15T class visual — replace with unit photo if required.",
   },
   aboutHeritage: {
     id: "about-heritage",

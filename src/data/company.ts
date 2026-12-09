@@ -83,10 +83,10 @@ export const COMPANY_INFO = {
 export const CONTACTS: Record<ContactDepartmentKey, ContactPerson> = {
   forklift: {
     id: "forklift",
-    department: "Forklift Rental Enquiries",
+    department: "Forklift Rental",
     shortDepartment: "Forklift Rental",
     contactPerson: "Elias Ping",
-    role: "Heavy Forklift Fleet (6T–15T+)",
+    role: "6T–15T+ Fleet",
     phoneDisplay: "+60 17-374 6886",
     phoneHref: "tel:+60173746886",
     secondaryPhoneDisplay: "03-3371 7666",
@@ -95,15 +95,14 @@ export const CONTACTS: Record<ContactDepartmentKey, ContactPerson> = {
     whatsappMessage:
       "Hi Elias, I would like to enquire about heavy-duty forklift rental. Could you assist me?",
     email: "eliasping72@lianann.com",
-    description:
-      "Daily and monthly availability for 6T, 8T, 10T and 15T heavy-duty forklifts.",
+    description: "Daily and monthly heavy forklift rental.",
   },
   transportation: {
     id: "transportation",
-    department: "Transportation Enquiries",
+    department: "Transportation",
     shortDepartment: "Transportation",
     contactPerson: "Elias Ping",
-    role: "Low Loaders, Truck With Crane (TWC) & Hydraulic Tail-Lifts",
+    role: "Trailers, Low Loaders & Cranes",
     phoneDisplay: "+60 17-374 6886",
     phoneHref: "tel:+60173746886",
     secondaryPhoneDisplay: "03-3372 4635",
@@ -112,15 +111,14 @@ export const CONTACTS: Record<ContactDepartmentKey, ContactPerson> = {
     whatsappMessage:
       "Hi Elias, I would like to enquire about trailer, low loader or truck with crane transportation services.",
     email: "eliasping72@lianann.com",
-    description:
-      "Low loaders, trailer haulage, truck with crane (TWC) and hydraulic tail-lift transport.",
+    description: "Low loaders, lorry cranes and cargo haulage.",
   },
   storage: {
     id: "storage",
-    department: "Storage & Warehousing Enquiries",
+    department: "Storage & Warehousing",
     shortDepartment: "Storage & Warehousing",
     contactPerson: "Elias Ping",
-    role: "Shah Alam Yard & Warehousing",
+    role: "Shah Alam Yard",
     phoneDisplay: "+60 17-374 6886",
     phoneHref: "tel:+60173746886",
     secondaryPhoneDisplay: "03-3372 4636",
@@ -129,15 +127,14 @@ export const CONTACTS: Record<ContactDepartmentKey, ContactPerson> = {
     whatsappMessage:
       "Hi Elias, I would like to enquire about your industrial storage and warehousing services.",
     email: "eliasping72@lianann.com",
-    description:
-      "Short-term and long-term machinery storage, industrial goods warehousing and loading support.",
+    description: "Machinery storage and warehouse loading.",
   },
   general: {
     id: "general",
     department: "General Enquiries",
     shortDepartment: "General Office",
-    contactPerson: "Shah Alam Office Desk",
-    role: "Lian Ann Lorry Transport & Forwarding Sdn Bhd (28139-T)",
+    contactPerson: "Shah Alam Office",
+    role: "Main Office & Accounts",
     phoneDisplay: "03-3372 4635",
     phoneHref: "tel:+60333724635",
     secondaryPhoneDisplay: "03-3371 7666",
@@ -146,8 +143,7 @@ export const CONTACTS: Record<ContactDepartmentKey, ContactPerson> = {
     whatsappMessage:
       "Hi, I would like to speak with Lian Ann Transport regarding forklift rental, transportation or warehousing services.",
     email: "hi@malaysiaforkliftrental.com",
-    description:
-      "Main office lines, corporate accounts, billing and general company enquiries.",
+    description: "Office lines, billing and general enquiries.",
   },
 };
 
@@ -167,22 +163,22 @@ export const COMPANY_STATS: CompanyStat[] = [
   {
     value: "100+",
     label: "Fleet Units",
-    detail: "Operational fleet supporting industrial material handling",
+    detail: "Ready for industrial jobs",
   },
   {
     value: "6T–15T",
-    label: "Forklifts",
-    detail: "Specialised in heavy-duty forklifts above 5 tonnes",
+    label: "Heavy Forklifts",
+    detail: "Specialists above 5 tonnes",
   },
   {
     value: "Daily & Monthly",
-    label: "Rental",
-    detail: "Flexible short-term and ongoing factory contracts",
+    label: "Flexible Rental",
+    detail: "Short or long-term hire",
   },
   {
     value: "Decades",
     label: "of Experience",
-    detail: "Long-established Shah Alam & Klang Valley operator",
+    detail: "Shah Alam & Klang Valley",
   },
 ];
 

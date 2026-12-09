@@ -27,7 +27,7 @@ export const CORE_SERVICES: CoreService[] = [
     mediaKey: "serviceForklift",
     contactKey: "forklift",
     shortDescription:
-      "6T, 8T, 10T and 15T forklifts for industrial material handling requirements, available for daily and monthly rental.",
+      "6T, 8T, 10T and 15T heavy forklifts for daily and monthly industrial rental.",
     ctaLabel: "Enquire About Forklift Rental",
     highlights: [
       "Specialised in heavy-duty capacities above 5 tonnes",
@@ -43,7 +43,7 @@ export const CORE_SERVICES: CoreService[] = [
     mediaKey: "serviceTransport",
     contactKey: "transportation",
     shortDescription:
-      "Trailer and low-bed trailer transportation for machinery, equipment and industrial cargo across Selangor and the Klang Valley.",
+      "Low-bed trailers, lorry cranes and cargo haulage across Selangor and Klang Valley.",
     ctaLabel: "Contact Our Transportation Team",
     highlights: [
       "Trailer and low-bed trailer haulage",
@@ -59,7 +59,7 @@ export const CORE_SERVICES: CoreService[] = [
     mediaKey: "serviceStorage",
     contactKey: "storage",
     shortDescription:
-      "Storage and warehousing solutions for industrial equipment, machinery and goods with loading and transportation support.",
+      "Short-term and long-term machinery storage with heavy forklift loading.",
     ctaLabel: "Enquire About Storage & Warehousing",
     highlights: [
       "Machinery, equipment and industrial goods storage",

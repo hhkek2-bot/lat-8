@@ -18,7 +18,7 @@ export default function HomePage() {
   return (
     <>
       {/* Section 2 — Full-Photo Hero Banner */}
-      <section className="relative isolate flex min-h-[520px] items-center overflow-hidden border-b border-slate-200 bg-slate-950 text-white sm:min-h-[600px] lg:min-h-[680px]">
+      <section className="relative isolate flex min-h-[520px] items-center overflow-hidden border-b border-slate-200 bg-slate-950 text-white sm:min-h-[580px] lg:min-h-[640px]">
         <Image
           src={MEDIA_ASSETS.heroFleet.src}
           alt={MEDIA_ASSETS.heroFleet.alt}
@@ -43,14 +43,14 @@ export default function HomePage() {
               Heavy-Duty Forklift Rental &amp; Industrial Solutions
             </h1>
             <p className="mt-5 text-base leading-relaxed text-slate-100 sm:text-lg">
-              Specialising in heavy-duty forklifts, trailer transportation, storage and warehousing
-              across Selangor and the Klang Valley.
+              Heavy forklifts from 6 to 15 tonnes, low-bed trailers, lorry cranes and storage across
+              Selangor and the Klang Valley.
             </p>
             <p className="mt-4 text-base font-bold tracking-wide text-red-400">
               Lift. Move. Store.
             </p>
 
-            <div className="mt-8 flex flex-wrap gap-3">
+            <div className="mt-8 flex flex-wrap items-center gap-3.5">
               <Link
                 href="/contact-us"
                 className="inline-flex items-center justify-center gap-2 rounded-sm bg-[#DC251D] px-6 py-3.5 text-[15px] font-bold text-white transition-colors hover:bg-red-700"
@@ -69,9 +69,9 @@ export default function HomePage() {
               </a>
               <a
                 href="#our-services"
-                className="inline-flex items-center justify-center rounded-sm border border-white/50 bg-slate-950/70 px-6 py-3.5 text-[15px] font-semibold text-white transition-colors hover:border-white hover:bg-slate-900"
+                className="px-2 py-2 text-[15px] font-semibold text-white underline underline-offset-4 hover:text-red-300"
               >
-                Explore Our Services
+                Explore Services
               </a>
             </div>
           </div>
@@ -88,9 +88,8 @@ export default function HomePage() {
             <h2 className="font-display text-3xl font-bold text-slate-950 sm:text-[2.375rem]">
               Our Services
             </h2>
-            <p className="mt-3 text-base leading-relaxed text-slate-700 sm:text-[17px]">
-              Integrated lifting, heavy transportation and industrial storage designed for factories,
-              logistics operators and engineering contractors.
+            <p className="mt-2.5 text-base leading-relaxed text-slate-700 sm:text-[17px]">
+              Lifting, transport and storage under one roof in Shah Alam.
             </p>
           </div>
 
@@ -110,15 +109,15 @@ export default function HomePage() {
               <h2 className="font-display text-3xl font-bold text-slate-950 sm:text-[2.375rem]">
                 Our Forklift Fleet
               </h2>
-              <p className="mt-3 text-base leading-relaxed text-slate-700 sm:text-[17px]">
-                Heavy-duty forklifts from 6 to 15 tonnes, available for daily and monthly rental.
+              <p className="mt-2.5 text-base leading-relaxed text-slate-700 sm:text-[17px]">
+                6T to 15T heavy forklifts for daily and monthly hire.
               </p>
             </div>
             <Link
               href="/forklift-rental"
               className="inline-flex items-center gap-1.5 text-[15px] font-bold text-slate-950 underline decoration-[#DC251D] underline-offset-4 hover:text-red-700"
             >
-              <span>View Full Forklift Specifications</span>
+              <span>Full Specifications</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </div>
@@ -138,24 +137,19 @@ export default function HomePage() {
             <MediaSlot assetKey="aboutHeritage" aspectClassName="aspect-[4/3]" />
           </div>
           <div className="lg:col-span-5">
-            <h2 className="font-display text-3xl font-bold text-slate-950 sm:text-4xl">
+            <h2 className="font-display text-3xl font-bold text-slate-950 sm:text-[2.375rem]">
               Built on Decades of Industrial Experience
             </h2>
             <p className="mt-4 text-base leading-relaxed text-slate-700">
-              {COMPANY_INFO.displayName} is a traditional Malaysian heavy equipment rental and
-              logistics operator with more than 100 operational fleet units. We focus on heavy-duty
-              material handling above 5 tonnes, backed by in-house trailer haulage and warehousing.
-            </p>
-            <p className="mt-3 text-base leading-relaxed text-slate-700">
-              The business has deep family and operational roots reportedly dating back to the
-              Japanese occupation period (exact establishment year and historical archive pending
-              final verification). Over decades of industrial change across Selangor, our priority has
-              remained practical: dependable equipment, direct communication and steady execution.
+              {COMPANY_INFO.displayName} runs over 100 heavy forklifts, low loaders, lorry cranes
+              and warehouse bays from our Shah Alam yard. For generations, factories, freight
+              forwarders and contractors across Selangor have relied on us for dependable heavy
+              lifting and direct service.
             </p>
             <div className="mt-7">
               <Link
                 href="/about-us"
-                className="inline-flex items-center gap-2 rounded-sm bg-slate-950 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-slate-800"
+                className="inline-flex items-center gap-2 rounded-sm bg-slate-950 px-5 py-2.5 text-[15px] font-semibold text-white transition-colors hover:bg-slate-800"
               >
                 <span>About Our Company</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -176,24 +170,20 @@ export default function HomePage() {
               <p className="mt-3 text-base leading-relaxed text-slate-800 sm:text-[17px]">
                 {SERVICE_AREAS.coverageStatement}
               </p>
-              <p className="mt-3 text-[15px] leading-relaxed text-slate-700">
-                {SERVICE_AREAS.extendedNote}
+              <p className="mt-2.5 text-[15px] leading-relaxed text-slate-700">
+                Extended trips to {SERVICE_AREAS.extendedAreas.join(", ")} available on request.
               </p>
             </div>
 
             <div className="border-t border-slate-300 pt-6 lg:col-span-7 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0">
               <p className="text-base font-bold text-slate-950">
-                {SERVICE_AREAS.primaryHeadline} Industrial Corridors
+                {SERVICE_AREAS.primaryHeadline}
               </p>
               <ul className="mt-4 grid grid-cols-2 gap-x-6 gap-y-2.5 text-[15px] font-medium text-slate-800 sm:grid-cols-3">
                 {SERVICE_AREAS.primaryAreas.map((area) => (
                   <li key={area}>{area}</li>
                 ))}
               </ul>
-              <p className="mt-6 border-t border-slate-200 pt-4 text-sm text-slate-700">
-                Extended regions (subject to confirmation):{" "}
-                {SERVICE_AREAS.extendedAreas.join(", ")}.
-              </p>
             </div>
           </div>
         </div>
@@ -204,11 +194,10 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
             <h2 className="font-display text-3xl font-bold text-slate-950 sm:text-[2.375rem]">
-              Contact the Right Person
+              Contact Us Directly
             </h2>
-            <p className="mt-3 text-base leading-relaxed text-slate-700 sm:text-[17px]">
-              Speak directly with the relevant department by telephone or WhatsApp for fleet
-              availability, haulage scheduling or storage space.
+            <p className="mt-2.5 text-base leading-relaxed text-slate-700 sm:text-[17px]">
+              Call or WhatsApp our team directly for availability and transport scheduling.
             </p>
           </div>
 

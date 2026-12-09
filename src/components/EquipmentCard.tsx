@@ -24,11 +24,8 @@ export function EquipmentCard({ unit }: EquipmentCardProps) {
             {unit.specs.ratedCapacity.replace(" (nominal)", "")}
           </span>
         </div>
-        <p className="mt-2.5 flex-1 text-[15px] leading-relaxed text-slate-700">
-          {unit.shortSummary}
-        </p>
-        <p className="mt-2.5 text-[13px] font-medium text-slate-600">
-          {unit.specs.rentalArrangements}
+        <p className="mt-2 flex-1 text-[15px] leading-relaxed text-slate-700">
+          {unit.homeSummary}
         </p>
         <div className="mt-4 flex items-center gap-5 border-t border-slate-200 pt-3.5 text-[15px] font-semibold">
           <a
@@ -43,7 +40,7 @@ export function EquipmentCard({ unit }: EquipmentCardProps) {
             href={`/forklift-rental#${unit.slug}`}
             className="text-slate-700 underline-offset-4 hover:text-slate-950 hover:underline"
           >
-            Specifications
+            Specs
           </Link>
         </div>
       </div>
