@@ -18,6 +18,7 @@ export function Footer() {
                   alt={`${COMPANY_INFO.displayName} logo`}
                   width={2233}
                   height={964}
+                  loading="eager"
                   className="h-9 w-auto shrink-0"
                 />
               </span>
@@ -170,12 +171,12 @@ export function Footer() {
               <li className="flex items-center gap-2.5">
                 <Globe className="h-4 w-4 shrink-0 text-red-400" aria-hidden="true" />
                 <a
-                  href={COMPANY_INFO.webstoreUrl}
+                  href={COMPANY_INFO.webstore.url}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-slate-200 hover:text-white"
                 >
-                  {COMPANY_INFO.websiteDisplay}
+                  Online Webstore (store.lat-8.com)
                 </a>
               </li>
               <li className="flex items-start gap-2.5">

@@ -25,6 +25,8 @@ export function GET() {
     `- Transportation: ${SITE_URL}/transportation`,
     `- Storage & Warehousing: ${SITE_URL}/storage-warehousing`,
     `- Contact Us: ${SITE_URL}/contact-us`,
+    `- Online Equipment Webstore: ${COMPANY_INFO.webstore.url}`,
+    `- AI Equipment Rental Assistant: ${COMPANY_INFO.webstore.aiAgentUrl}`,
     ``,
     `## Forklift Rental Capacities`,
     ...FORKLIFT_CATEGORIES.map(

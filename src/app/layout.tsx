@@ -4,6 +4,7 @@ import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { FloatingWhatsApp } from "@/components/ContactActions";
+import { LiveChatWidget } from "@/components/LiveChatWidget";
 import { AnalyticsScripts } from "@/components/AnalyticsScripts";
 import { COMPANY_INFO, SITE_URL } from "@/data/company";
 import { buildOrganizationJsonLd } from "@/data/seo";
@@ -62,6 +63,7 @@ export default function RootLayout({
         </main>
         <Footer />
         <FloatingWhatsApp />
+        <LiveChatWidget />
         <AnalyticsScripts />
         <script
           type="application/ld+json"

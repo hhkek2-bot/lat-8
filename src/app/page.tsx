@@ -59,6 +59,15 @@ export default function HomePage() {
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
               <a
+                href={COMPANY_INFO.webstore.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 rounded-sm border border-white/60 bg-white px-6 py-3.5 text-[15px] font-bold text-slate-950 transition-colors hover:bg-slate-100"
+              >
+                <span>Visit Online Store</span>
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </a>
+              <a
                 href="#our-services"
                 className="inline-flex items-center justify-center rounded-sm border border-white/50 bg-slate-950/70 px-6 py-3.5 text-[15px] font-semibold text-white transition-colors hover:border-white hover:bg-slate-900"
               >

@@ -32,7 +32,16 @@ export const COMPANY_INFO = {
   displayName: "Lian Ann Transport",
   shortName: "LAT",
   logoPath: "/images/lian-ann-logo.svg",
-  webstoreUrl: "https://lianann.antbuildz.com",
+  webstoreUrl: "https://store.lat-8.com/",
+  webstore: {
+    url: "https://store.lat-8.com/",
+    tenantId: "69ed8a536b52d84588c5c4aa",
+    aiAgentId: "69ed8a536b52d84588c5c4c1",
+    aiAgentName: "Lian Ann Equipment Rental Assistant",
+    aiAgentUrl: "https://store.lat-8.com/ai?agent=69ed8a536b52d84588c5c4c1",
+    aiAgentEmbedUrl:
+      "https://store.lat-8.com/ai/embed?agent=69ed8a536b52d84588c5c4c1&embed=1",
+  },
   websiteDisplay: "www.malaysiaforkliftrental.com",
   registrationNo: "28139-T",
   tagline: "Lift. Move. Store.",
