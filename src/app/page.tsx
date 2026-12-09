@@ -2,11 +2,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { CompanyStatsBar } from "@/components/CompanyStatsBar";
-import { ContactCard } from "@/components/ContactCard";
+import { EmailLink, PhoneLink, WhatsAppButton } from "@/components/ContactActions";
 import { EquipmentCard } from "@/components/EquipmentCard";
 import { MediaSlot } from "@/components/MediaSlot";
 import { ServiceCard } from "@/components/ServiceCard";
-import { COMPANY_INFO, CONTACT_LIST, SERVICE_AREAS } from "@/data/company";
+import { COMPANY_INFO, CONTACTS, SERVICE_AREAS } from "@/data/company";
 import { FORKLIFT_CATEGORIES } from "@/data/equipment";
 import { MEDIA_ASSETS } from "@/data/media";
 import { buildPageMetadata } from "@/data/seo";
@@ -189,26 +189,67 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Section 8 — Contact the Right Person */}
+      {/* Section 8 — Contact Us Directly */}
       <section className="border-t border-slate-200 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="max-w-2xl">
-            <h2 className="font-display text-3xl font-bold text-slate-950 sm:text-[2.375rem]">
-              Contact Us Directly
-            </h2>
-            <p className="mt-2.5 text-base leading-relaxed text-slate-700 sm:text-[17px]">
-              Call or WhatsApp our team directly for availability and transport scheduling.
-            </p>
-          </div>
+          <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-12">
+            <div className="lg:col-span-5">
+              <h2 className="font-display text-3xl font-bold text-slate-950 sm:text-[2.375rem]">
+                Contact Us Directly
+              </h2>
+              <p className="mt-3 text-base leading-relaxed text-slate-700 sm:text-[17px]">
+                WhatsApp, call or email our Shah Alam team for forklift rental, transport or
+                storage enquiries.
+              </p>
+              <div className="mt-6 flex flex-wrap gap-3">
+                <WhatsAppButton
+                  contact={CONTACTS.forklift}
+                  label="WhatsApp +60 17-374 6886"
+                  location="home_contact_direct"
+                  variant="primary"
+                />
+                <PhoneLink
+                  contact={CONTACTS.forklift}
+                  location="home_contact_direct"
+                  label="Call Now"
+                  variant="button"
+                />
+              </div>
+            </div>
 
-          <div className="mt-10 grid grid-cols-1 gap-10 md:grid-cols-2 xl:grid-cols-4">
-            {CONTACT_LIST.map((contact) => (
-              <ContactCard
-                key={contact.id}
-                contact={contact}
-                location="home_contact_directory"
-              />
-            ))}
+            <dl className="divide-y divide-slate-200 border-y border-slate-200 text-[15px] lg:col-span-7">
+              <div className="flex flex-col gap-1 py-4 sm:flex-row sm:items-center sm:justify-between">
+                <dt className="font-semibold text-slate-600">WhatsApp &amp; Mobile</dt>
+                <dd>
+                  <PhoneLink
+                    contact={CONTACTS.forklift}
+                    location="home_contact_direct"
+                    variant="inline"
+                  />
+                </dd>
+              </div>
+              <div className="flex flex-col gap-1 py-4 sm:flex-row sm:items-center sm:justify-between">
+                <dt className="font-semibold text-slate-600">Office Telephone</dt>
+                <dd className="flex flex-wrap gap-x-4 gap-y-1 font-semibold text-slate-950 tabular-nums">
+                  {COMPANY_INFO.officePhones.map((phone) => (
+                    <a
+                      key={phone.href}
+                      href={phone.href}
+                      className="underline underline-offset-4 hover:text-red-700"
+                    >
+                      {phone.display}
+                    </a>
+                  ))}
+                </dd>
+              </div>
+              <div className="flex flex-col gap-1 py-4 sm:flex-row sm:items-center sm:justify-between">
+                <dt className="font-semibold text-slate-600">Email</dt>
+                <dd className="flex flex-col items-start gap-1 sm:items-end">
+                  <EmailLink contact={CONTACTS.forklift} location="home_contact_direct" />
+                  <EmailLink contact={CONTACTS.general} location="home_contact_direct" />
+                </dd>
+              </div>
+            </dl>
           </div>
         </div>
       </section>

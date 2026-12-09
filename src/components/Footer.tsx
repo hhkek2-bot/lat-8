@@ -138,7 +138,7 @@ export function Footer() {
                     href={CONTACTS.forklift.phoneHref}
                     className="block text-slate-200 hover:text-white"
                   >
-                    {COMPANY_INFO.generalPhoneDisplay} ({COMPANY_INFO.primaryContactName})
+                    {COMPANY_INFO.generalPhoneDisplay} (WhatsApp / Mobile)
                   </a>
                   <span className="block text-[13px] text-slate-300">
                     Office: {COMPANY_INFO.officePhoneSummary}
