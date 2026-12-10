@@ -44,10 +44,13 @@ export const COMPANY_INFO = {
   },
   websiteDisplay: "www.malaysiaforkliftrental.com",
   registrationNo: "28139-T",
+  sisterEntity: "LATz (M) Sdn Bhd (148175-D)",
+  establishedYear: "1948",
+  klangOriginAddress: "T-2260, Batu 2, Jalan Batu 3, Sg. Rasa, 41300 Klang, Selangor Darul Ehsan",
   tagline: "Lift. Move. Store.",
   establishedClaim:
-    "Long-established Malaysian operation with roots reportedly dating back to the Japanese occupation period (exact founding year subject to verification).",
-  establishedShort: "Decades of Industry Experience",
+    "Established since 1948 in Sungai Rasa, Klang and serving Malaysian industry across Selangor and the Klang Valley for nearly eight decades.",
+  establishedShort: "Established Since 1948",
   coverageStatement: "Serving Selangor, Klang Valley and surrounding industrial regions.",
   address: {
     street: "Lot 6411 & 6667, Jln. Dato Mohd Sidin, Kg. Bukit Badak, Seksyen 36",
@@ -176,9 +179,9 @@ export const COMPANY_STATS: CompanyStat[] = [
     detail: "Short or long-term hire",
   },
   {
-    value: "Decades",
-    label: "of Experience",
-    detail: "Shah Alam & Klang Valley",
+    value: "Since 1948",
+    label: "Established Heritage",
+    detail: "Nearly 80 years in Selangor",
   },
 ];
 

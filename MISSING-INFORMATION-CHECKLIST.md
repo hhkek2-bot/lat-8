@@ -12,7 +12,7 @@
 - [x] Verified PDPA contact emails (`eliasping72@lianann.com`, `hi@malaysiaforkliftrental.com`)
 
 ## 2. Historical & Fleet Verification (`src/data/company.ts`, `src/app/about-us/page.tsx`)
-- [ ] Confirm exact establishment year and factual founding history (verify claim regarding origins dating back to the Japanese occupation period before removing the verification disclaimer)
+- [x] Verified establishment year from printed company brochures (`Established since 1948` in Sungai Rasa, Klang -> Seksyen 36, Shah Alam; sister entity `LATz (M) Sdn Bhd (148175-D)`)
 - [ ] Confirm exact current fleet count statement (`100+ Fleet Units`)
 - [ ] Confirm any genuine safety, operator or operational accreditations (only add if documented proof exists)
 

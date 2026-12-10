@@ -71,9 +71,9 @@ export const CORE_SERVICES: CoreService[] = [
 
 export const TRANSPORTATION_CATEGORIES = [
   {
-    title: "Truck With Crane (TWC) & Trailer Transport",
+    title: "Truck With Crane (TWC) & Self-Loading Haulage",
     description:
-      "Self-loading lorry cranes and road haulage trailers for industrial goods, steel structures, containers, crated equipment and factory cargo across Klang Valley industrial estates.",
+      "Lorry cranes (lifting cargo up to ~6 tonnes) built for tight factories, low-ceiling workshops, remote sites without cranes and highland deliveries—handling loading, haulage and placement with one vehicle.",
     specsNote: "Trailer deck length, crane lifting reach and payload limits: [Verify Fleet Vehicle Specifications]",
   },
   {
@@ -83,15 +83,15 @@ export const TRANSPORTATION_CATEGORIES = [
     specsNote: "Low-bed capacity and axle configuration: [Verify Fleet Vehicle Specifications]",
   },
   {
-    title: "Heavy Machinery & Hydraulic Tail-Lift Haulage",
+    title: "Hydraulic Tail-Lift & Factory Cargo Haulage",
     description:
-      "Point-to-point transport for manufacturing machinery, plant equipment and palletised loads—including hydraulic tail-lift trucks and hydraulic pallet truck support for ground-level loading.",
+      "Point-to-point road transport for manufacturing machinery, plant equipment and palletised loads—supported by hydraulic tail-lifts, hydraulic pallet trucks, roller skates and jacks where ground-level handling is required.",
     specsNote: "Route assessment and loading requirements confirmed prior to dispatch.",
   },
   {
-    title: "Industrial Equipment Transportation",
+    title: "Industrial Equipment & Forklift Mobilisation",
     description:
-      "Coordinated transport for rental forklifts, site equipment and contractor assets—allowing you to book both the forklift and its delivery together.",
+      "Coordinated transport for rental forklifts, site equipment and contractor assets—allowing you to book both the forklift and its delivery together under one schedule.",
     specsNote: "Synchronised delivery and collection with your forklift rental schedule.",
   },
 ] as const;

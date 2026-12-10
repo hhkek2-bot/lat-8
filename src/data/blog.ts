@@ -19,6 +19,44 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "lian-ann-transport-story-since-1948",
+    title: "Since 1948: From Sungai Rasa, Klang to Heavy Lifting Across Selangor",
+    description:
+      "How Lian Ann Lorry Transport & Forwarding Sdn Bhd grew from post-war transport roots in Klang into a 100+ unit heavy forklift, low-loader and lorry crane specialist in Shah Alam.",
+    publishedDate: "2026-12-10",
+    readTime: "4 min read",
+    category: "Company Heritage",
+    mediaKey: "yardOfficeForklift",
+    relatedServiceHref: "/about-us/",
+    relatedServiceLabel: "About Lian Ann Transport",
+    sections: [
+      {
+        heading: "Roots in Klang Since 1948",
+        paragraphs: [
+          "Lian Ann Lorry Transport & Forwarding Sdn Bhd (28139-T) began operations in 1948, building a long-standing reputation in Sungai Rasa along Jalan Batu Tiga, Klang. Over nearly eight decades, the business stayed focused on practical, heavy-duty industrial work rather than general consumer moving.",
+        ],
+      },
+      {
+        heading: "Solving Jobs Standard Equipment Could Not Handle",
+        paragraphs: [
+          "Working directly with factories, machinery dealers and contractors across Selangor, the fleet evolved around specialised capabilities documented in Lian Ann's operational history:",
+        ],
+        bullets: [
+          "Special forklifts above 5 tonnes (6T, 8T, 10T, 12T, 15T and up to 20T–25T capacity on request)",
+          "Low-clearance 5T–7T container-entry forklifts and long-fork (72-inch) handling for deep machinery crates",
+          "Truck-With-Crane (TWC) self-loading lorries capable of reaching tight factory floors, low-ceiling workshops and highland routes such as Genting Highlands, Fraser's Hill and Cameron Highlands",
+          "Low loaders, hydraulic tail-lifts, hydraulic pallet trucks, roller skates and jacks",
+        ],
+      },
+      {
+        heading: "Shah Alam Seksyen 36 Today",
+        paragraphs: [
+          "From our expanded yard at Lot 6411 & 6667, Kg. Bukit Badak, Seksyen 36 in Shah Alam, Lian Ann Transport runs more than 100 operational units—giving industrial buyers one team for lifting, haulage and short- or long-term storage.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "choosing-heavy-duty-forklift-6t-to-15t-selangor",
     title: "How to Choose Between a 6T, 8T, 10T and 15T Forklift",
     description:

@@ -87,11 +87,13 @@ export default function ForkliftRentalPage() {
             </div>
             <div>
               <h2 className="font-display text-xl font-bold text-slate-950">
-                Site Delivery Coordination
+                Special &amp; Container-Entry Options
               </h2>
               <p className="mt-2 text-[15px] leading-relaxed text-slate-700">
-                Delivery and collection via our trailer and low-bed fleet across{" "}
-                {SERVICE_AREAS.primaryAreas.slice(0, 6).join(", ")} and wider Selangor.
+                Delivery via our low-bed fleet across{" "}
+                {SERVICE_AREAS.primaryAreas.slice(0, 6).join(", ")} and wider Selangor—plus
+                low-clearance container-entry units, long-fork (72&quot;) attachments and 20-ft
+                high-lift units upon enquiry.
               </p>
             </div>
           </div>

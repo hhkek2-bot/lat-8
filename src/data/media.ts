@@ -54,7 +54,7 @@ export const MEDIA_ASSETS = {
   fleet8t: {
     id: "fleet-8t",
     src: "/images/fleet-8t.webp",
-    alt: "7-to-8-tonne class heavy-duty yellow diesel forklift in side profile under the covered yard bay",
+    alt: "Clean TCM 7-to-8-tonne class heavy-duty yellow diesel forklift in side profile under the covered yard bay",
     width: 1600,
     height: 1200,
     sourceType: "genuine",
@@ -76,6 +76,22 @@ export const MEDIA_ASSETS = {
     sourceType: "illustrative",
     captionNote: "Illustrative 15T class visual — replace with unit photo if required.",
   },
+  fleet12t: {
+    id: "fleet-12t",
+    src: "/images/fleet-12t.webp",
+    alt: "12-tonne heavy-duty yellow forklift (120 series) in side profile at the Shah Alam yard",
+    width: 1600,
+    height: 1200,
+    sourceType: "genuine",
+  },
+  yardOfficeForklift: {
+    id: "yard-office-forklift",
+    src: "/images/yard-office-forklift.webp",
+    alt: "Heavy-duty 7-tonne forklift parked outside the two-storey Lian Ann Transport office building in Shah Alam",
+    width: 1920,
+    height: 1280,
+    sourceType: "genuine",
+  },
   aboutHeritage: {
     id: "about-heritage",
     src: "/images/about-heritage.webp",
@@ -95,7 +111,7 @@ export const MEDIA_ASSETS = {
   transportCranes: {
     id: "transport-cranes",
     src: "/images/transport-cranes.webp",
-    alt: "Three red flatbed lorry crane trucks lined up for heavy machinery loading and haulage",
+    alt: "Red Truck With Crane (TWC) dropside lorry equipped with hydraulic crane PMA 66931 at the Selangor yard",
     width: 1920,
     height: 1280,
     sourceType: "genuine",

@@ -138,20 +138,21 @@ export default function HomePage() {
           </div>
           <div className="lg:col-span-5">
             <h2 className="font-display text-3xl font-bold text-slate-950 sm:text-[2.375rem]">
-              Built on Decades of Industrial Experience
+              Serving Malaysian Industry Since 1948
             </h2>
             <p className="mt-4 text-base leading-relaxed text-slate-700">
-              {COMPANY_INFO.displayName} runs over 100 heavy forklifts, low loaders, lorry cranes
-              and warehouse bays from our Shah Alam yard. For generations, factories, freight
-              forwarders and contractors across Selangor have relied on us for dependable heavy
-              lifting and direct service.
+              Established in 1948 in Sungai Rasa, Klang, {COMPANY_INFO.displayName} has grown over
+              nearly eight decades into a trusted Selangor heavy lifting and transport specialist.
+              From our Seksyen 36 Shah Alam yard, our 100+ unit fleet supports factories, freight
+              forwarders and contractors with heavy forklifts, low loaders, lorry cranes and
+              storage.
             </p>
             <div className="mt-6">
               <Link
                 href="/about-us/"
                 className="inline-flex items-center gap-1.5 text-[15px] font-bold text-slate-950 underline decoration-[#DC251D] underline-offset-4 hover:text-red-700"
               >
-                <span>About Our Company</span>
+                <span>Read Our Story</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             </div>
