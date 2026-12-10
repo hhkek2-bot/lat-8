@@ -201,13 +201,20 @@ export default function HomePage() {
                 WhatsApp, call or email our Shah Alam team for forklift rental, transport or
                 storage enquiries.
               </p>
-              <div className="mt-6">
+              <div className="mt-6 flex flex-wrap items-center gap-5">
                 <WhatsAppButton
                   contact={CONTACTS.forklift}
                   label="WhatsApp +60 17-374 6886"
                   location="home_contact_direct"
                   variant="primary"
                 />
+                <Link
+                  href="/contact-us"
+                  className="inline-flex items-center gap-1.5 text-[15px] font-bold text-slate-950 underline decoration-[#DC251D] underline-offset-4 hover:text-red-700"
+                >
+                  <span>Contact Us</span>
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
               </div>
             </div>
 
