@@ -1,4 +1,4 @@
-import { PhoneLink, WhatsAppButton } from "@/components/ContactActions";
+import { PhoneLink } from "@/components/ContactActions";
 import { PageHeader } from "@/components/PageHeader";
 import { COMPANY_INFO, CONTACTS, SERVICE_AREAS } from "@/data/company";
 import { buildBreadcrumbJsonLd, buildPageMetadata } from "@/data/seo";
@@ -35,19 +35,21 @@ export default function ContactUsPage() {
               <dl className="mt-6 divide-y divide-slate-200 border-y border-slate-200 text-[15px]">
                 <div className="py-3.5">
                   <dt className="font-semibold text-slate-600">WhatsApp &amp; Mobile</dt>
-                  <dd className="mt-2 flex flex-wrap items-center gap-3">
-                    <WhatsAppButton
-                      contact={CONTACTS.forklift}
-                      label="WhatsApp +60 17-374 6886"
-                      location="contact_page_direct"
-                      variant="primary"
-                    />
+                  <dd className="mt-1 flex flex-wrap items-center gap-4 font-semibold text-slate-950 tabular-nums">
                     <PhoneLink
                       contact={CONTACTS.forklift}
                       location="contact_page_direct"
-                      label="Call +60 17-374 6886"
-                      variant="button"
+                      label={COMPANY_INFO.generalPhoneDisplay}
+                      variant="inline"
                     />
+                    <a
+                      href={`https://wa.me/${CONTACTS.forklift.whatsappNumber}?text=${encodeURIComponent(CONTACTS.forklift.whatsappMessage)}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-sm font-semibold text-red-700 underline underline-offset-4 hover:text-red-800"
+                    >
+                      Open WhatsApp
+                    </a>
                   </dd>
                 </div>
                 <div className="py-3.5">
@@ -118,14 +120,14 @@ export default function ContactUsPage() {
                 <strong className="text-slate-950">{COMPANY_INFO.address.full}</strong>, providing
                 direct access to Shah Alam, Klang, Port Klang and the wider Klang Valley.
               </p>
-              <div className="mt-5">
+              <div className="mt-4">
                 <a
                   href={COMPANY_INFO.address.googleMapsHref}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center rounded-sm bg-slate-950 px-4 py-2.5 text-[15px] font-semibold text-white transition-colors hover:bg-slate-800"
+                  className="text-[15px] font-bold text-slate-950 underline decoration-[#DC251D] underline-offset-4 hover:text-red-700"
                 >
-                  Open Shah Alam Yard in Google Maps
+                  Open Shah Alam Yard in Google Maps &rarr;
                 </a>
               </div>
               <div className="mt-8 border-t border-slate-200 pt-5">

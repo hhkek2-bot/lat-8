@@ -128,7 +128,7 @@ export function LiveChatWidget() {
   return (
     <div
       data-antbuildz-ai-widget
-      className="fixed bottom-[70px] right-4 z-50 sm:bottom-[76px] sm:right-6"
+      className="fixed bottom-4 right-4 z-50 sm:bottom-6 sm:right-6"
     >
       {!isOpen && (
         <button

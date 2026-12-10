@@ -3,7 +3,6 @@ import { Barlow, Manrope } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
-import { FloatingWhatsApp } from "@/components/ContactActions";
 import { LiveChatWidget } from "@/components/LiveChatWidget";
 import { AnalyticsScripts } from "@/components/AnalyticsScripts";
 import { COMPANY_INFO, SITE_URL } from "@/data/company";
@@ -62,7 +61,6 @@ export default function RootLayout({
           {children}
         </main>
         <Footer />
-        <FloatingWhatsApp />
         <LiveChatWidget />
         <AnalyticsScripts />
         <script

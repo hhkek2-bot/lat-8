@@ -50,7 +50,7 @@ export default function HomePage() {
               Lift. Move. Store.
             </p>
 
-            <div className="mt-8 flex flex-wrap items-center gap-3.5">
+            <div className="mt-8 flex flex-wrap items-center gap-5">
               <Link
                 href="/contact-us"
                 className="inline-flex items-center justify-center gap-2 rounded-sm bg-[#DC251D] px-6 py-3.5 text-[15px] font-bold text-white transition-colors hover:bg-red-700"
@@ -62,14 +62,14 @@ export default function HomePage() {
                 href={COMPANY_INFO.webstore.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 rounded-sm border border-white/60 bg-white px-6 py-3.5 text-[15px] font-bold text-slate-950 transition-colors hover:bg-slate-100"
+                className="inline-flex items-center gap-1.5 text-[15px] font-semibold text-white underline underline-offset-4 hover:text-red-300"
               >
                 <span>Visit Online Store</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </a>
               <a
                 href="#our-services"
-                className="px-2 py-2 text-[15px] font-semibold text-white underline underline-offset-4 hover:text-red-300"
+                className="text-[15px] font-semibold text-slate-200 underline-offset-4 hover:text-white hover:underline"
               >
                 Explore Services
               </a>
@@ -146,10 +146,10 @@ export default function HomePage() {
               forwarders and contractors across Selangor have relied on us for dependable heavy
               lifting and direct service.
             </p>
-            <div className="mt-7">
+            <div className="mt-6">
               <Link
                 href="/about-us"
-                className="inline-flex items-center gap-2 rounded-sm bg-slate-950 px-5 py-2.5 text-[15px] font-semibold text-white transition-colors hover:bg-slate-800"
+                className="inline-flex items-center gap-1.5 text-[15px] font-bold text-slate-950 underline decoration-[#DC251D] underline-offset-4 hover:text-red-700"
               >
                 <span>About Our Company</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -201,18 +201,12 @@ export default function HomePage() {
                 WhatsApp, call or email our Shah Alam team for forklift rental, transport or
                 storage enquiries.
               </p>
-              <div className="mt-6 flex flex-wrap gap-3">
+              <div className="mt-6">
                 <WhatsAppButton
                   contact={CONTACTS.forklift}
                   label="WhatsApp +60 17-374 6886"
                   location="home_contact_direct"
                   variant="primary"
-                />
-                <PhoneLink
-                  contact={CONTACTS.forklift}
-                  location="home_contact_direct"
-                  label="Call Now"
-                  variant="button"
                 />
               </div>
             </div>

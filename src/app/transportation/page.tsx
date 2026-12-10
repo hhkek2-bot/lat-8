@@ -96,7 +96,7 @@ export default function TransportationPage() {
               <div className="flex flex-wrap gap-3 lg:col-span-4 lg:justify-end">
                 <Link
                   href="/forklift-rental"
-                  className="inline-flex items-center gap-2 rounded-sm bg-slate-950 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-slate-800"
+                  className="inline-flex items-center gap-1.5 text-[15px] font-bold text-slate-950 underline decoration-[#DC251D] underline-offset-4 hover:text-red-700"
                 >
                   <span>View Forklift Fleet</span>
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />

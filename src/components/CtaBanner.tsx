@@ -1,5 +1,5 @@
 import type { ContactPerson } from "@/data/company";
-import { PhoneLink, WhatsAppButton } from "./ContactActions";
+import { WhatsAppButton } from "./ContactActions";
 
 interface CtaBannerProps {
   heading: string;
@@ -27,19 +27,19 @@ export function CtaBanner({
             {description}
           </p>
         </div>
-        <div className="flex flex-wrap gap-3">
+        <div className="flex flex-wrap items-center gap-5">
           <WhatsAppButton
             contact={contact}
             label={whatsappLabel}
             location={location}
             variant="primary"
           />
-          <PhoneLink
-            contact={contact}
-            location={location}
-            label={`Call ${contact.phoneDisplay}`}
-            variant="button"
-          />
+          <a
+            href={contact.phoneHref}
+            className="text-[15px] font-semibold text-slate-200 underline underline-offset-4 hover:text-white tabular-nums"
+          >
+            Call {contact.phoneDisplay}
+          </a>
         </div>
       </div>
     </section>

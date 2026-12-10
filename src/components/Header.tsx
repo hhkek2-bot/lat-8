@@ -4,7 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, MessageCircle, Phone, ShoppingBag, X } from "lucide-react";
+import { Menu, MessageCircle, X } from "lucide-react";
 import { buildWhatsAppHref, COMPANY_INFO, CONTACTS, MAIN_NAVIGATION } from "@/data/company";
 import { trackContactClick } from "@/lib/analytics";
 
@@ -61,32 +61,17 @@ export function Header() {
               </Link>
             );
           })}
-        </nav>
-
-        <div className="hidden shrink-0 items-center gap-2.5 xl:flex">
-          <a
-            href={primaryContact.phoneHref}
-            onClick={() =>
-              trackContactClick({
-                channel: "phone",
-                department: primaryContact.department,
-                location: "header",
-              })
-            }
-            className="hidden items-center gap-1.5 whitespace-nowrap text-sm font-semibold text-slate-900 hover:text-red-700 tabular-nums 2xl:inline-flex"
-          >
-            <Phone className="h-4 w-4 shrink-0 text-red-700" aria-hidden="true" />
-            <span>{primaryContact.phoneDisplay}</span>
-          </a>
           <a
             href={COMPANY_INFO.webstore.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-sm border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-900 transition-colors hover:border-slate-900 hover:bg-slate-50 xl:px-3.5 xl:text-[15px]"
+            className="whitespace-nowrap px-2.5 py-2 text-sm font-medium text-slate-700 transition-colors hover:text-slate-950 xl:px-3 xl:text-[15px]"
           >
-            <ShoppingBag className="h-4 w-4 shrink-0 text-[#DC251D]" aria-hidden="true" />
-            <span>Webstore</span>
+            Webstore
           </a>
+        </nav>
+
+        <div className="hidden shrink-0 items-center xl:flex">
           <a
             href={whatsappHref}
             target="_blank"
@@ -98,7 +83,7 @@ export function Header() {
                 location: "header",
               })
             }
-            className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-sm bg-[#DC251D] px-3.5 py-2 text-sm font-semibold text-white transition-colors hover:bg-red-700 xl:px-4 xl:text-[15px]"
+            className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-sm bg-[#DC251D] px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-red-700 xl:text-[15px]"
           >
             <MessageCircle className="h-4 w-4" aria-hidden="true" />
             <span>WhatsApp</span>
@@ -146,19 +131,18 @@ export function Header() {
                 </Link>
               );
             })}
-          </nav>
-
-          <div className="mt-4 grid grid-cols-1 gap-2 border-t border-slate-200 pt-4 sm:grid-cols-3">
             <a
               href={COMPANY_INFO.webstore.url}
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setMenuOpen(false)}
-              className="inline-flex items-center justify-center gap-2 rounded-sm border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-900"
+              className="py-3 text-sm font-medium text-slate-700 hover:text-slate-950"
             >
-              <ShoppingBag className="h-4 w-4 text-[#DC251D]" aria-hidden="true" />
-              <span>Webstore</span>
+              Webstore
             </a>
+          </nav>
+
+          <div className="mt-4 flex items-center justify-between gap-4 border-t border-slate-200 pt-4">
             <a
               href={primaryContact.phoneHref}
               onClick={() => {
@@ -169,10 +153,9 @@ export function Header() {
                   location: "mobile_menu",
                 });
               }}
-              className="inline-flex items-center justify-center gap-2 rounded-sm border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-900 tabular-nums"
+              className="text-sm font-semibold text-slate-900 underline underline-offset-4 tabular-nums"
             >
-              <Phone className="h-4 w-4 text-slate-600" aria-hidden="true" />
-              <span>Call {primaryContact.phoneDisplay}</span>
+              Call {primaryContact.phoneDisplay}
             </a>
             <a
               href={whatsappHref}
@@ -186,10 +169,10 @@ export function Header() {
                   location: "mobile_menu",
                 });
               }}
-              className="inline-flex items-center justify-center gap-2 rounded-sm bg-[#DC251D] px-4 py-2.5 text-sm font-semibold text-white hover:bg-red-700"
+              className="inline-flex items-center justify-center gap-2 rounded-sm bg-[#DC251D] px-4 py-2 text-sm font-semibold text-white hover:bg-red-700"
             >
               <MessageCircle className="h-4 w-4" aria-hidden="true" />
-              <span>WhatsApp Team</span>
+              <span>WhatsApp</span>
             </a>
           </div>
         </div>

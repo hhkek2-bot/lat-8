@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import type { ContactPerson } from "@/data/company";
-import { PhoneLink, WhatsAppButton } from "./ContactActions";
+import { WhatsAppButton } from "./ContactActions";
 
 interface PageHeaderProps {
   title: string;
@@ -52,19 +52,19 @@ export function PageHeader({
         </p>
 
         {contact && (
-          <div className="mt-7 flex flex-wrap gap-3">
+          <div className="mt-7 flex flex-wrap items-center gap-5">
             <WhatsAppButton
               contact={contact}
               label={whatsappLabel ?? `Enquire on WhatsApp`}
               location={location}
               variant="primary"
             />
-            <PhoneLink
-              contact={contact}
-              location={location}
-              label={`Call ${contact.phoneDisplay}`}
-              variant="button"
-            />
+            <a
+              href={contact.phoneHref}
+              className="text-[15px] font-semibold text-slate-200 underline underline-offset-4 hover:text-white tabular-nums"
+            >
+              Or call {contact.phoneDisplay}
+            </a>
           </div>
         )}
       </div>
