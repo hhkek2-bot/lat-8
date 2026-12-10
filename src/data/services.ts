@@ -23,7 +23,7 @@ export const CORE_SERVICES: CoreService[] = [
     id: "forklift-rental",
     pillar: "LIFT",
     title: "Heavy-Duty Forklift Rental",
-    href: "/forklift-rental",
+    href: "/forklift-rental/",
     mediaKey: "serviceForklift",
     contactKey: "forklift",
     shortDescription:
@@ -39,7 +39,7 @@ export const CORE_SERVICES: CoreService[] = [
     id: "transportation",
     pillar: "MOVE",
     title: "Transportation Services",
-    href: "/transportation",
+    href: "/transportation/",
     mediaKey: "serviceTransport",
     contactKey: "transportation",
     shortDescription:
@@ -55,7 +55,7 @@ export const CORE_SERVICES: CoreService[] = [
     id: "storage-warehousing",
     pillar: "STORE",
     title: "Storage & Warehousing",
-    href: "/storage-warehousing",
+    href: "/storage-warehousing/",
     mediaKey: "serviceStorage",
     contactKey: "storage",
     shortDescription:

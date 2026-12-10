@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Mail, MapPin, Clock, Phone, Globe, Printer } from "lucide-react";
-import { COMPANY_INFO, CONTACTS, MAIN_NAVIGATION } from "@/data/company";
+import { Mail, MapPin, Clock, Phone, Globe, Printer, MessageCircle } from "lucide-react";
+import { buildWhatsAppHref, COMPANY_INFO, CONTACTS, MAIN_NAVIGATION } from "@/data/company";
 
 export function Footer() {
   const currentYear = 2026;
@@ -66,7 +66,7 @@ export function Footer() {
             <ul className="mt-4 space-y-2.5 text-[15px]">
               <li>
                 <Link
-                  href="/forklift-rental#6-ton"
+                  href="/forklift-rental/#6-ton"
                   className="text-slate-300 transition-colors hover:text-red-400"
                 >
                   6 Ton Forklift Rental
@@ -74,7 +74,7 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  href="/forklift-rental#8-ton"
+                  href="/forklift-rental/#8-ton"
                   className="text-slate-300 transition-colors hover:text-red-400"
                 >
                   8 Ton Forklift Rental
@@ -82,7 +82,7 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  href="/forklift-rental#10-ton"
+                  href="/forklift-rental/#10-ton"
                   className="text-slate-300 transition-colors hover:text-red-400"
                 >
                   10 Ton Forklift Rental
@@ -90,7 +90,7 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  href="/forklift-rental#15-ton"
+                  href="/forklift-rental/#15-ton"
                   className="text-slate-300 transition-colors hover:text-red-400"
                 >
                   15 Ton Forklift Rental
@@ -98,7 +98,7 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  href="/transportation"
+                  href="/transportation/"
                   className="text-slate-300 transition-colors hover:text-red-400"
                 >
                   Low Loaders, TWC &amp; Tail-Lifts
@@ -106,7 +106,7 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  href="/storage-warehousing"
+                  href="/storage-warehousing/"
                   className="text-slate-300 transition-colors hover:text-red-400"
                 >
                   Industrial Storage &amp; Warehousing
@@ -183,6 +183,17 @@ export function Footer() {
                 <Clock className="mt-1 h-4 w-4 shrink-0 text-red-400" aria-hidden="true" />
                 <span className="text-slate-300">{COMPANY_INFO.operatingHours.summary}</span>
               </li>
+              <li className="pt-2">
+                <a
+                  href={buildWhatsAppHref(CONTACTS.forklift)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-sm bg-[#DC251D] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-red-700"
+                >
+                  <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                  <span>WhatsApp {COMPANY_INFO.generalPhoneDisplay}</span>
+                </a>
+              </li>
             </ul>
           </div>
         </div>
@@ -193,10 +204,10 @@ export function Footer() {
             rights reserved.
           </p>
           <div className="flex flex-wrap items-center gap-5">
-            <Link href="/privacy-policy" className="hover:text-white">
+            <Link href="/privacy-policy/" className="hover:text-white">
               Privacy Policy
             </Link>
-            <Link href="/contact-us" className="hover:text-white">
+            <Link href="/contact-us/" className="hover:text-white">
               Contact Directory
             </Link>
           </div>

@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { CompanyStatsBar } from "@/components/CompanyStatsBar";
-import { EmailLink, PhoneLink, WhatsAppButton } from "@/components/ContactActions";
+import { EmailLink, PhoneLink } from "@/components/ContactActions";
 import { EquipmentCard } from "@/components/EquipmentCard";
 import { MediaSlot } from "@/components/MediaSlot";
 import { ServiceCard } from "@/components/ServiceCard";
@@ -52,7 +52,7 @@ export default function HomePage() {
 
             <div className="mt-8 flex flex-wrap items-center gap-5">
               <Link
-                href="/contact-us"
+                href="/contact-us/"
                 className="inline-flex items-center justify-center gap-2 rounded-sm bg-[#DC251D] px-6 py-3.5 text-[15px] font-bold text-white transition-colors hover:bg-red-700"
               >
                 <span>Contact Our Team</span>
@@ -114,7 +114,7 @@ export default function HomePage() {
               </p>
             </div>
             <Link
-              href="/forklift-rental"
+              href="/forklift-rental/"
               className="inline-flex items-center gap-1.5 text-[15px] font-bold text-slate-950 underline decoration-[#DC251D] underline-offset-4 hover:text-red-700"
             >
               <span>Full Specifications</span>
@@ -148,7 +148,7 @@ export default function HomePage() {
             </p>
             <div className="mt-6">
               <Link
-                href="/about-us"
+                href="/about-us/"
                 className="inline-flex items-center gap-1.5 text-[15px] font-bold text-slate-950 underline decoration-[#DC251D] underline-offset-4 hover:text-red-700"
               >
                 <span>About Our Company</span>
@@ -201,16 +201,10 @@ export default function HomePage() {
                 WhatsApp, call or email our Shah Alam team for forklift rental, transport or
                 storage enquiries.
               </p>
-              <div className="mt-6 flex flex-wrap items-center gap-5">
-                <WhatsAppButton
-                  contact={CONTACTS.forklift}
-                  label="WhatsApp +60 17-374 6886"
-                  location="home_contact_direct"
-                  variant="primary"
-                />
+              <div className="mt-6">
                 <Link
-                  href="/contact-us"
-                  className="inline-flex items-center gap-1.5 text-[15px] font-bold text-slate-950 underline decoration-[#DC251D] underline-offset-4 hover:text-red-700"
+                  href="/contact-us/"
+                  className="inline-flex items-center justify-center gap-2 rounded-sm bg-[#DC251D] px-6 py-3.5 text-[15px] font-bold text-white transition-colors hover:bg-red-700"
                 >
                   <span>Contact Us</span>
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />

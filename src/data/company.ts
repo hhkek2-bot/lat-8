@@ -206,9 +206,10 @@ export const SERVICE_AREAS = {
 
 export const MAIN_NAVIGATION = [
   { label: "Home", href: "/" },
-  { label: "About Us", href: "/about-us" },
-  { label: "Forklift Rental", href: "/forklift-rental" },
-  { label: "Transportation", href: "/transportation" },
-  { label: "Storage & Warehousing", href: "/storage-warehousing" },
-  { label: "Contact Us", href: "/contact-us" },
+  { label: "About Us", href: "/about-us/" },
+  { label: "Forklift Rental", href: "/forklift-rental/" },
+  { label: "Transportation", href: "/transportation/" },
+  { label: "Storage & Warehousing", href: "/storage-warehousing/" },
+  { label: "Blog", href: "/blog/" },
+  { label: "Contact Us", href: "/contact-us/" },
 ] as const;

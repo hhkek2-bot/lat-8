@@ -4,16 +4,12 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, MessageCircle, X } from "lucide-react";
-import { buildWhatsAppHref, COMPANY_INFO, CONTACTS, MAIN_NAVIGATION } from "@/data/company";
-import { trackContactClick } from "@/lib/analytics";
+import { Menu, ShoppingBag, X } from "lucide-react";
+import { COMPANY_INFO, MAIN_NAVIGATION } from "@/data/company";
 
 export function Header() {
   const pathname = usePathname();
   const [menuOpen, setMenuOpen] = useState(false);
-
-  const primaryContact = CONTACTS.forklift;
-  const whatsappHref = buildWhatsAppHref(primaryContact);
 
   return (
     <header className="sticky top-0 z-40 border-b border-slate-200 bg-white">
@@ -44,7 +40,7 @@ export function Header() {
         <nav aria-label="Primary navigation" className="hidden items-center gap-0.5 xl:flex xl:gap-1">
           {MAIN_NAVIGATION.map((item) => {
             const isActive =
-              item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);
+              item.href === "/" ? pathname === "/" : pathname.startsWith(item.href.replace(/\/$/, ""));
 
             return (
               <Link
@@ -61,32 +57,17 @@ export function Header() {
               </Link>
             );
           })}
-          <a
-            href={COMPANY_INFO.webstore.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="whitespace-nowrap px-2.5 py-2 text-sm font-medium text-slate-700 transition-colors hover:text-slate-950 xl:px-3 xl:text-[15px]"
-          >
-            Webstore
-          </a>
         </nav>
 
         <div className="hidden shrink-0 items-center xl:flex">
           <a
-            href={whatsappHref}
+            href={COMPANY_INFO.webstore.url}
             target="_blank"
             rel="noopener noreferrer"
-            onClick={() =>
-              trackContactClick({
-                channel: "whatsapp",
-                department: primaryContact.department,
-                location: "header",
-              })
-            }
-            className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-sm bg-[#DC251D] px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-red-700 xl:text-[15px]"
+            className="inline-flex items-center gap-2 whitespace-nowrap rounded-sm border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-950 transition-colors hover:border-slate-900 hover:bg-slate-50 xl:text-[15px]"
           >
-            <MessageCircle className="h-4 w-4" aria-hidden="true" />
-            <span>WhatsApp</span>
+            <ShoppingBag className="h-4 w-4 shrink-0 text-[#DC251D]" aria-hidden="true" />
+            <span>Webstore</span>
           </a>
         </div>
 
@@ -114,7 +95,7 @@ export function Header() {
           <nav aria-label="Mobile navigation" className="flex flex-col divide-y divide-slate-100">
             {MAIN_NAVIGATION.map((item) => {
               const isActive =
-                item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);
+                item.href === "/" ? pathname === "/" : pathname.startsWith(item.href.replace(/\/$/, ""));
               return (
                 <Link
                   key={item.href}
@@ -131,48 +112,18 @@ export function Header() {
                 </Link>
               );
             })}
+          </nav>
+
+          <div className="mt-4 border-t border-slate-200 pt-4">
             <a
               href={COMPANY_INFO.webstore.url}
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setMenuOpen(false)}
-              className="py-3 text-sm font-medium text-slate-700 hover:text-slate-950"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-sm border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-950 hover:border-slate-900"
             >
-              Webstore
-            </a>
-          </nav>
-
-          <div className="mt-4 flex items-center justify-between gap-4 border-t border-slate-200 pt-4">
-            <a
-              href={primaryContact.phoneHref}
-              onClick={() => {
-                setMenuOpen(false);
-                trackContactClick({
-                  channel: "phone",
-                  department: primaryContact.department,
-                  location: "mobile_menu",
-                });
-              }}
-              className="text-sm font-semibold text-slate-900 underline underline-offset-4 tabular-nums"
-            >
-              Call {primaryContact.phoneDisplay}
-            </a>
-            <a
-              href={whatsappHref}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => {
-                setMenuOpen(false);
-                trackContactClick({
-                  channel: "whatsapp",
-                  department: primaryContact.department,
-                  location: "mobile_menu",
-                });
-              }}
-              className="inline-flex items-center justify-center gap-2 rounded-sm bg-[#DC251D] px-4 py-2 text-sm font-semibold text-white hover:bg-red-700"
-            >
-              <MessageCircle className="h-4 w-4" aria-hidden="true" />
-              <span>WhatsApp</span>
+              <ShoppingBag className="h-4 w-4 text-[#DC251D]" aria-hidden="true" />
+              <span>Visit Webstore</span>
             </a>
           </div>
         </div>

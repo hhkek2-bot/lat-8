@@ -83,7 +83,7 @@ export default function AboutUsPage() {
                 </ul>
                 <div className="mt-6">
                   <Link
-                    href="/forklift-rental"
+                    href="/forklift-rental/"
                     className="inline-flex items-center gap-1.5 text-sm font-semibold text-slate-950 underline decoration-[#DC251D] underline-offset-4 hover:text-red-700"
                   >
                     <span>Explore Heavy Forklift Fleet</span>

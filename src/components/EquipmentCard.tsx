@@ -37,7 +37,7 @@ export function EquipmentCard({ unit }: EquipmentCardProps) {
             Enquire {unit.tonnageLabel}
           </a>
           <Link
-            href={`/forklift-rental#${unit.slug}`}
+            href={`/forklift-rental/#${unit.slug}`}
             className="text-slate-700 underline-offset-4 hover:text-slate-950 hover:underline"
           >
             Specs

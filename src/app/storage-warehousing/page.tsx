@@ -113,7 +113,7 @@ export default function StorageWarehousingPage() {
 
               <div className="mt-6">
                 <Link
-                  href="/transportation"
+                  href="/transportation/"
                   className="inline-flex items-center gap-1.5 text-sm font-semibold text-slate-950 underline decoration-[#DC251D] underline-offset-4 hover:text-red-700"
                 >
                   <span>Need transport into or out of storage?</span>

@@ -34,7 +34,7 @@ export const PAGE_SEO: Record<PageKey, PageSEOConfig> = {
     ],
   },
   about: {
-    path: "/about-us",
+    path: "/about-us/",
     title: `About Us | Established Heavy Forklift & Logistics Specialist | ${COMPANY_INFO.displayName}`,
     description:
       "Long-established Malaysian heavy-duty forklift rental, trailer transportation and warehousing operator with 100+ fleet units serving Selangor and the Klang Valley.",
@@ -45,7 +45,7 @@ export const PAGE_SEO: Record<PageKey, PageSEOConfig> = {
     ],
   },
   forkliftRental: {
-    path: "/forklift-rental",
+    path: "/forklift-rental/",
     title: `Heavy-Duty Forklift Rental in Selangor (6T–15T) | ${COMPANY_INFO.displayName}`,
     description:
       "Rent 6T, 8T, 10T and 15T heavy-duty forklifts on daily or monthly terms in Shah Alam, Klang, Port Klang, Subang, Puchong and across Selangor.",
@@ -63,7 +63,7 @@ export const PAGE_SEO: Record<PageKey, PageSEOConfig> = {
     ],
   },
   transportation: {
-    path: "/transportation",
+    path: "/transportation/",
     title: `Trailer & Low-Bed Transportation Services Selangor | ${COMPANY_INFO.displayName}`,
     description:
       "Trailer and low-bed trailer haulage for heavy machinery, industrial equipment and cargo in Selangor and Klang Valley. Direct WhatsApp and telephone dispatch.",
@@ -75,7 +75,7 @@ export const PAGE_SEO: Record<PageKey, PageSEOConfig> = {
     ],
   },
   storageWarehousing: {
-    path: "/storage-warehousing",
+    path: "/storage-warehousing/",
     title: `Industrial Storage & Warehousing Solutions Selangor | ${COMPANY_INFO.displayName}`,
     description:
       "Short-term and long-term machinery storage, equipment holding and industrial warehousing in Selangor with heavy forklift loading and transport coordination.",
@@ -86,7 +86,7 @@ export const PAGE_SEO: Record<PageKey, PageSEOConfig> = {
     ],
   },
   contact: {
-    path: "/contact-us",
+    path: "/contact-us/",
     title: `Contact Us | Direct WhatsApp & Telephone Enquiries | ${COMPANY_INFO.displayName}`,
     description:
       "Speak directly with our Forklift Rental, Transportation or Storage & Warehousing desk via WhatsApp or telephone. Serving Selangor and the Klang Valley.",
@@ -97,7 +97,7 @@ export const PAGE_SEO: Record<PageKey, PageSEOConfig> = {
     ],
   },
   privacy: {
-    path: "/privacy-policy",
+    path: "/privacy-policy/",
     title: `Privacy Policy | ${COMPANY_INFO.displayName}`,
     description: `Privacy notice and personal data handling guidelines for ${COMPANY_INFO.displayName}.`,
     keywords: ["privacy policy"],
