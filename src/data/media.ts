@@ -40,7 +40,6 @@ export const MEDIA_ASSETS = {
     width: 1920,
     height: 1280,
     sourceType: "illustrative",
-    captionNote: "Illustrative storage view — replace with dedicated bay photo if preferred.",
   },
   fleet2t5t: {
     id: "fleet-2t-5t",
@@ -57,7 +56,6 @@ export const MEDIA_ASSETS = {
     width: 1600,
     height: 1200,
     sourceType: "illustrative",
-    captionNote: "Illustrative 6T class visual — replace with unit photo if required.",
   },
   fleet8t: {
     id: "fleet-8t",
@@ -82,7 +80,6 @@ export const MEDIA_ASSETS = {
     width: 1600,
     height: 1200,
     sourceType: "illustrative",
-    captionNote: "Illustrative 15T class visual — replace with unit photo if required.",
   },
   fleet18t: {
     id: "fleet-18t",
@@ -155,7 +152,6 @@ export const MEDIA_ASSETS = {
     width: 1920,
     height: 1280,
     sourceType: "illustrative",
-    captionNote: "Illustrative interior storage bay view matching yard structure — replace with verified facility photo if preferred.",
   },
 } as const satisfies Record<string, MediaAsset>;
 

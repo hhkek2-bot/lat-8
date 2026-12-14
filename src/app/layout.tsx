@@ -26,11 +26,25 @@ const manrope = Manrope({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `Heavy-Duty Forklift Rental & Industrial Logistics | ${COMPANY_INFO.displayName}`,
+    default: `Forklift Rental (2T–23T) & Machinery Moving Selangor | ${COMPANY_INFO.displayName}`,
     template: `%s`,
   },
   description:
-    "Forklift rental from 2T to 23T (including 6T, 8T, 10T, 15T, 18T & 23T), machinery shifting, low-bed transport, lorry cranes and warehousing across Selangor and the Klang Valley.",
+    "2T–23T forklift rental (6T, 8T, 10T, 15T, 18T, 23T), machinery shifting, low-bed trailers, lorry cranes & warehousing across Selangor and Klang Valley.",
+  openGraph: {
+    images: [
+      {
+        url: `${SITE_URL}/images/og-cover.jpg`,
+        width: 1600,
+        height: 1000,
+        alt: `${COMPANY_INFO.displayName} — 2T–23T Forklift Rental & Machinery Moving Selangor`,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: [`${SITE_URL}/images/og-cover.jpg`],
+  },
   ...(GSC_VERIFICATION
     ? {
         verification: {

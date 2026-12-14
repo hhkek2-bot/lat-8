@@ -23,6 +23,7 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
   if (!post) return {};
 
   const canonical = `${SITE_URL}/blog/${post.slug}/`;
+  const ogImg = `${SITE_URL}/images/og-cover.jpg`;
   return {
     title: `${post.title} | ${COMPANY_INFO.displayName}`,
     description: post.description,
@@ -33,6 +34,20 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
       url: canonical,
       locale: "en_MY",
       type: "article",
+      images: [
+        {
+          url: ogImg,
+          width: 1600,
+          height: 1000,
+          alt: post.title,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: post.title,
+      description: post.description,
+      images: [ogImg],
     },
   };
 }

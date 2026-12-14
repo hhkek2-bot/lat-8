@@ -1,6 +1,15 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { COMPANY_INFO } from "@/data/company";
+
+export const metadata: Metadata = {
+  title: `Page Not Found | ${COMPANY_INFO.displayName}`,
+  robots: {
+    index: false,
+    follow: false,
+  },
+};
 
 export default function NotFound() {
   return (

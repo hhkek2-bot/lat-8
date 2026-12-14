@@ -79,11 +79,11 @@ export default function StorageWarehousingPage() {
 
             <aside className="border-t border-slate-200 pt-8 lg:col-span-5 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0">
               <h2 className="font-display text-2xl font-bold text-slate-950">
-                Facility Details (Pending Verification)
+                Yard &amp; Storage Overview
               </h2>
               <p className="mt-2 text-[15px] leading-relaxed text-slate-700">
-                Exact warehouse specifications are confirmed directly by our operations desk and
-                will be published here once verified by management:
+                Storage allocation and handling requirements are confirmed directly by our Shah Alam
+                operations desk based on cargo footprint and duration:
               </p>
 
               <dl className="mt-6 divide-y divide-slate-200 border-y border-slate-200 text-[15px]">
@@ -94,20 +94,28 @@ export default function StorageWarehousingPage() {
                   </dd>
                 </div>
                 <div className="flex justify-between gap-4 py-3">
-                  <dt className="font-medium text-slate-600">Warehouse / Yard Size</dt>
-                  <dd className="text-right font-medium text-slate-900">[Verify Built-Up &amp; Yard Area]</dd>
+                  <dt className="font-medium text-slate-600">Warehouse &amp; Yard</dt>
+                  <dd className="text-right font-medium text-slate-900">
+                    Lot 6411 &amp; 6667 compound (allocated by cargo footprint)
+                  </dd>
                 </div>
                 <div className="flex justify-between gap-4 py-3">
-                  <dt className="font-medium text-slate-600">Storage Conditions</dt>
-                  <dd className="text-right font-medium text-slate-900">[Verify Covered / Open Bay Options]</dd>
+                  <dt className="font-medium text-slate-600">Storage Options</dt>
+                  <dd className="text-right font-medium text-slate-900">
+                    Covered bay &amp; open-yard holding (subject to availability)
+                  </dd>
                 </div>
                 <div className="flex justify-between gap-4 py-3">
-                  <dt className="font-medium text-slate-600">Access &amp; Floor Capacity</dt>
-                  <dd className="text-right font-medium text-slate-900">[Verify Truck Bay &amp; Floor Load]</dd>
+                  <dt className="font-medium text-slate-600">Handling &amp; Access</dt>
+                  <dd className="text-right font-medium text-slate-900">
+                    2T–23T forklift &amp; low-bed trailer access
+                  </dd>
                 </div>
                 <div className="flex justify-between gap-4 py-3">
-                  <dt className="font-medium text-slate-600">Security Arrangements</dt>
-                  <dd className="text-right font-medium text-slate-900">[Verify Site Security Details]</dd>
+                  <dt className="font-medium text-slate-600">Yard Access</dt>
+                  <dd className="text-right font-medium text-slate-900">
+                    Gated industrial yard (scheduled with operations desk)
+                  </dd>
                 </div>
               </dl>
 

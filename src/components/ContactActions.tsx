@@ -2,7 +2,6 @@
 
 import { Mail, MessageCircle, Phone } from "lucide-react";
 import { buildWhatsAppHref, CONTACTS, type ContactPerson } from "@/data/company";
-import { trackContactClick } from "@/lib/analytics";
 
 interface WhatsAppButtonProps {
   contact: ContactPerson;
@@ -39,14 +38,8 @@ export function WhatsAppButton({
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      onClick={() =>
-        trackContactClick({
-          channel: "whatsapp",
-          department: contact.department,
-          location,
-          label,
-        })
-      }
+      data-ga-location={location}
+      data-ga-department={contact.department}
       className={`inline-flex items-center justify-center gap-2 rounded-sm px-4 py-2.5 text-[15px] font-semibold transition-colors ${variantClasses[variant]} ${className}`}
     >
       <MessageCircle className="h-4 w-4 shrink-0" aria-hidden="true" />
@@ -70,20 +63,12 @@ export function PhoneLink({
   variant = "button",
   className = "",
 }: PhoneLinkProps) {
-  const handleClick = () => {
-    trackContactClick({
-      channel: "phone",
-      department: contact.department,
-      location,
-      label: label ?? contact.phoneDisplay,
-    });
-  };
-
   if (variant === "inline") {
     return (
       <a
         href={contact.phoneHref}
-        onClick={handleClick}
+        data-ga-location={location}
+        data-ga-department={contact.department}
         className={`inline-flex items-center gap-2 text-[15px] font-bold text-slate-950 underline-offset-4 hover:text-red-700 hover:underline tabular-nums ${className}`}
       >
         <Phone className="h-4 w-4 shrink-0 text-slate-600" aria-hidden="true" />
@@ -100,7 +85,8 @@ export function PhoneLink({
   return (
     <a
       href={contact.phoneHref}
-      onClick={handleClick}
+      data-ga-location={location}
+      data-ga-department={contact.department}
       className={`inline-flex items-center justify-center gap-2 rounded-sm px-4 py-2.5 text-[15px] font-semibold transition-colors tabular-nums ${buttonClasses} ${className}`}
     >
       <Phone className="h-4 w-4 shrink-0" aria-hidden="true" />
@@ -119,14 +105,8 @@ export function EmailLink({ contact, location, className = "" }: EmailLinkProps)
   return (
     <a
       href={`mailto:${contact.email}`}
-      onClick={() =>
-        trackContactClick({
-          channel: "email",
-          department: contact.department,
-          location,
-          label: contact.email,
-        })
-      }
+      data-ga-location={location}
+      data-ga-department={contact.department}
       className={`inline-flex max-w-full items-center gap-2 text-sm text-slate-700 underline-offset-4 hover:text-slate-950 hover:underline ${className}`}
     >
       <Mail className="h-4 w-4 shrink-0 text-slate-500" aria-hidden="true" />
@@ -145,14 +125,8 @@ export function FloatingWhatsApp() {
         href={href}
         target="_blank"
         rel="noopener noreferrer"
-        onClick={() =>
-          trackContactClick({
-            channel: "whatsapp",
-            department: contact.department,
-            location: "floating_button",
-            label: "Floating WhatsApp",
-          })
-        }
+        data-ga-location="floating_button"
+        data-ga-department={contact.department}
         className="inline-flex items-center gap-2 rounded-sm border border-red-800 bg-[#DC251D] px-4 py-2.5 text-sm font-semibold text-white shadow-md transition-colors hover:bg-red-700"
       >
         <MessageCircle className="h-4 w-4 shrink-0" aria-hidden="true" />

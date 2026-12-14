@@ -22,7 +22,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "lian-ann-transport-story-since-1948",
     title: "Since 1948: From Sungai Rasa, Klang to Heavy Lifting Across Selangor",
     description:
-      "How Lian Ann Lorry Transport & Forwarding Sdn Bhd grew from post-war transport roots in Klang into a 100+ unit forklift (2T–23T), low-loader and lorry crane specialist in Shah Alam.",
+      "How Lian Ann Transport grew from 1948 Klang roots into a 100+ unit forklift (2T–23T), low-loader and lorry crane specialist in Shah Alam, Selangor.",
     publishedDate: "2026-12-10",
     readTime: "4 min read",
     category: "Company Heritage",
@@ -60,7 +60,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "choosing-heavy-duty-forklift-6t-to-15t-selangor",
     title: "How to Choose Between 2T, 6T, 10T, 15T, 18T and 23T Forklifts",
     description:
-      "Practical factors Selangor factory and logistics managers should check before hiring a forklift for shifting or moving: load centre, dimensions, lifting height and site surface.",
+      "Practical checks before hiring a 2T–23T forklift in Selangor for machinery shifting: load centre, dimensions, lifting height and ground surface.",
     publishedDate: "2026-12-10",
     readTime: "4 min read",
     category: "Forklift Rental Guide",

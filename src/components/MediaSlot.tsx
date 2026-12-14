@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { MEDIA_ASSETS, type MediaAssetKey } from "@/data/media";
+import { MEDIA_ASSETS, type MediaAsset, type MediaAssetKey } from "@/data/media";
 
 interface MediaSlotProps {
   assetKey: MediaAssetKey;
@@ -14,7 +14,7 @@ export function MediaSlot({
   className = "",
   aspectClassName = "aspect-[3/2]",
 }: MediaSlotProps) {
-  const asset = MEDIA_ASSETS[assetKey];
+  const asset: MediaAsset = MEDIA_ASSETS[assetKey];
 
   return (
     <figure className={className}>
@@ -29,7 +29,7 @@ export function MediaSlot({
           className="h-full w-full object-cover"
         />
       </div>
-      {"captionNote" in asset && asset.captionNote && (
+      {asset.captionNote && (
         <figcaption className="mt-2.5 text-[13px] leading-snug text-slate-600">
           {asset.captionNote}
         </figcaption>

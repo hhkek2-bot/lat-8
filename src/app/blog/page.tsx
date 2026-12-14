@@ -11,17 +11,32 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Industrial Lifting & Logistics Guides | Lian Ann Transport",
   description:
-    "Practical guides on choosing 2T–23T forklifts for machinery shifting, low loader vs lorry crane transport, and storage planning in Selangor and the Klang Valley.",
+    "Practical guides on choosing 2T–23T forklifts for machinery shifting, low loader vs lorry crane transport, and storage planning in Selangor & Klang Valley.",
   alternates: {
     canonical: `${SITE_URL}/blog/`,
   },
   openGraph: {
     title: "Industrial Lifting & Logistics Guides | Lian Ann Transport",
     description:
-      "Practical guides on choosing 2T–23T forklifts for machinery shifting, low loader vs lorry crane transport, and storage planning in Selangor.",
+      "Practical guides on choosing 2T–23T forklifts for machinery shifting, low loader vs lorry crane transport, and storage planning in Selangor & Klang Valley.",
     url: `${SITE_URL}/blog/`,
     locale: "en_MY",
     type: "website",
+    images: [
+      {
+        url: `${SITE_URL}/images/og-cover.jpg`,
+        width: 1600,
+        height: 1000,
+        alt: "Lian Ann Transport heavy-duty forklift fleet in Shah Alam, Selangor",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Industrial Lifting & Logistics Guides | Lian Ann Transport",
+    description:
+      "Practical guides on choosing 2T–23T forklifts for machinery shifting, low loader vs lorry crane transport, and storage planning in Selangor & Klang Valley.",
+    images: [`${SITE_URL}/images/og-cover.jpg`],
   },
 };
 

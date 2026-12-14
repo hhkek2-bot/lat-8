@@ -57,6 +57,19 @@ export function Footer() {
                 </li>
               ))}
             </ul>
+            <p className="mt-5 flex flex-wrap items-center gap-2.5 text-xs font-medium text-slate-300">
+              <Link href="/" className="hover:text-white">
+                English
+              </Link>
+              <span aria-hidden="true">&middot;</span>
+              <Link href="/ms/" className="hover:text-white">
+                Bahasa Malaysia
+              </Link>
+              <span aria-hidden="true">&middot;</span>
+              <Link href="/zh/" className="hover:text-white">
+                中文
+              </Link>
+            </p>
           </div>
 
           <div>
@@ -188,6 +201,8 @@ export function Footer() {
                   href={buildWhatsAppHref(CONTACTS.forklift)}
                   target="_blank"
                   rel="noopener noreferrer"
+                  data-ga-location="footer_whatsapp"
+                  data-ga-department="Forklift Rental"
                   className="inline-flex items-center gap-2 rounded-sm bg-[#DC251D] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-red-700"
                 >
                   <MessageCircle className="h-4 w-4" aria-hidden="true" />
@@ -204,8 +219,8 @@ export function Footer() {
             rights reserved.
           </p>
           <div className="flex flex-wrap items-center gap-5">
-            <Link href="/privacy-policy/" className="hover:text-white">
-              Privacy Policy
+            <Link href="/forklift-rental/" className="hover:text-white">
+              2T–23T Forklift Fleet
             </Link>
             <Link href="/contact-us/" className="hover:text-white">
               Contact Directory

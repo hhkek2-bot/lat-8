@@ -8,22 +8,27 @@ export type PageKey =
   | "forkliftRental"
   | "transportation"
   | "storageWarehousing"
-  | "contact"
-  | "privacy";
+  | "contact";
+
+export type HreflangBase = "" | "forklift-rental" | "transportation";
 
 interface PageSEOConfig {
   path: string;
   title: string;
   description: string;
   keywords: string[];
+  absoluteTitle?: boolean;
+  hreflangBase?: HreflangBase;
 }
+
+const DEFAULT_OG_IMAGE = `${SITE_URL}/images/og-cover.jpg`;
 
 export const PAGE_SEO: Record<PageKey, PageSEOConfig> = {
   home: {
     path: "/",
     title: `Forklift Rental (2T–23T) & Machinery Moving Selangor | ${COMPANY_INFO.displayName}`,
     description:
-      "Forklift rental from 2T to 23T (including 6T, 8T, 10T, 15T, 18T & 23T), machinery shifting, low-bed transport, lorry cranes and warehousing across Selangor and Klang Valley.",
+      "2T–23T forklift rental (6T, 8T, 10T, 15T, 18T, 23T), machinery shifting, low-bed trailers, lorry cranes & warehousing across Selangor and Klang Valley.",
     keywords: [
       "forklift rental Selangor",
       "heavy-duty forklift rental Klang Valley",
@@ -33,6 +38,8 @@ export const PAGE_SEO: Record<PageKey, PageSEOConfig> = {
       "low-bed trailer Selangor",
       "industrial warehousing Selangor",
     ],
+    absoluteTitle: true,
+    hreflangBase: "",
   },
   about: {
     path: "/about-us/",
@@ -49,7 +56,7 @@ export const PAGE_SEO: Record<PageKey, PageSEOConfig> = {
     path: "/forklift-rental/",
     title: `Forklift Rental in Selangor (2T–23T) | ${COMPANY_INFO.displayName}`,
     description:
-      "Rent 2T–5T, 6T, 8T, 10T, 15T, 18T and 23T forklifts for daily or monthly machinery shifting and factory moving in Shah Alam, Klang, Subang, Puchong and across Selangor.",
+      "Rent 2T–23T forklifts (2T–5T, 6T, 8T, 10T, 15T, 18T, 23T) for daily or monthly machinery shifting in Shah Alam, Klang, Subang, Puchong & Selangor.",
     keywords: [
       "forklift rental Selangor",
       "forklift rental Shah Alam",
@@ -65,6 +72,7 @@ export const PAGE_SEO: Record<PageKey, PageSEOConfig> = {
       "daily forklift rental",
       "monthly forklift rental",
     ],
+    hreflangBase: "forklift-rental",
   },
   transportation: {
     path: "/transportation/",
@@ -77,6 +85,7 @@ export const PAGE_SEO: Record<PageKey, PageSEOConfig> = {
       "factory moving transport Klang Valley",
       "lorry crane rental Shah Alam",
     ],
+    hreflangBase: "transportation",
   },
   storageWarehousing: {
     path: "/storage-warehousing/",
@@ -100,24 +109,82 @@ export const PAGE_SEO: Record<PageKey, PageSEOConfig> = {
       "machinery shifting enquiry Shah Alam",
     ],
   },
-  privacy: {
-    path: "/privacy-policy/",
-    title: `Privacy Policy | ${COMPANY_INFO.displayName}`,
-    description: `Privacy notice and personal data handling guidelines for ${COMPANY_INFO.legalName}.`,
-    keywords: ["privacy policy"],
-  },
 };
+
+function buildHreflangLanguages(hreflangBase?: HreflangBase) {
+  if (hreflangBase === undefined) return undefined;
+  const suffix = hreflangBase ? `${hreflangBase}/` : "";
+  return {
+    "en-MY": `${SITE_URL}/${suffix}`,
+    "ms-MY": `${SITE_URL}/ms/${suffix}`,
+    "zh-Hans-MY": `${SITE_URL}/zh/${suffix}`,
+    "x-default": `${SITE_URL}/${suffix}`,
+  };
+}
+
+export function buildLocalizedPageMetadata(input: {
+  title: string;
+  description: string;
+  path: string;
+  locale: "ms_MY" | "zh_MY";
+  hreflangBase: HreflangBase;
+  absoluteTitle?: boolean;
+}): Metadata {
+  const canonicalUrl = `${SITE_URL}${input.path}`;
+  const languages = buildHreflangLanguages(input.hreflangBase);
+
+  return {
+    title: input.absoluteTitle ? { absolute: input.title } : input.title,
+    description: input.description,
+    alternates: {
+      canonical: canonicalUrl,
+      ...(languages ? { languages } : {}),
+    },
+    robots: {
+      index: true,
+      follow: true,
+    },
+    openGraph: {
+      title: input.title,
+      description: input.description,
+      url: canonicalUrl,
+      siteName: COMPANY_INFO.displayName,
+      locale: input.locale,
+      type: "website",
+      images: [
+        {
+          url: DEFAULT_OG_IMAGE,
+          width: 1600,
+          height: 1000,
+          alt: `${COMPANY_INFO.displayName} — 2T–23T Forklift Rental & Machinery Moving Selangor`,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: input.title,
+      description: input.description,
+      images: [DEFAULT_OG_IMAGE],
+    },
+  };
+}
 
 export function buildPageMetadata(key: PageKey): Metadata {
   const cfg = PAGE_SEO[key];
   const canonicalUrl = cfg.path === "/" ? `${SITE_URL}/` : `${SITE_URL}${cfg.path}`;
+  const languages = buildHreflangLanguages(cfg.hreflangBase);
 
   return {
-    title: cfg.title,
+    title: cfg.absoluteTitle ? { absolute: cfg.title } : cfg.title,
     description: cfg.description,
     keywords: cfg.keywords,
     alternates: {
       canonical: canonicalUrl,
+      ...(languages ? { languages } : {}),
+    },
+    robots: {
+      index: true,
+      follow: true,
     },
     openGraph: {
       title: cfg.title,
@@ -126,11 +193,20 @@ export function buildPageMetadata(key: PageKey): Metadata {
       siteName: COMPANY_INFO.displayName,
       locale: "en_MY",
       type: "website",
+      images: [
+        {
+          url: DEFAULT_OG_IMAGE,
+          width: 1600,
+          height: 1000,
+          alt: `${COMPANY_INFO.displayName} — 2T–23T Forklift Rental & Machinery Moving Selangor`,
+        },
+      ],
     },
     twitter: {
-      card: "summary",
+      card: "summary_large_image",
       title: cfg.title,
       description: cfg.description,
+      images: [DEFAULT_OG_IMAGE],
     },
   };
 }
@@ -139,9 +215,12 @@ export function buildOrganizationJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
+    "@id": `${SITE_URL}/#organization`,
     name: COMPANY_INFO.displayName,
     legalName: COMPANY_INFO.legalName,
     foundingDate: "1948",
+    logo: `${SITE_URL}${COMPANY_INFO.logoPath}`,
+    image: DEFAULT_OG_IMAGE,
     description:
       "Malaysian industrial equipment rental and transport company established since 1948, providing forklifts from 2T to 23T (2T–5T, 6T, 8T, 10T, 15T, 18T, 23T), machinery shifting, low-bed trailers, lorry cranes and warehousing across Selangor and the Klang Valley.",
     url: SITE_URL,
@@ -160,6 +239,23 @@ export function buildOrganizationJsonLd() {
       name: `${area}, Malaysia`,
     })),
     sameAs: [COMPANY_INFO.webstoreUrl],
+    contactPoint: [
+      {
+        "@type": "ContactPoint",
+        contactType: "Forklift Rental & Machinery Shifting",
+        name: CONTACTS.forklift.contactPerson,
+        telephone: CONTACTS.forklift.phoneDisplay,
+        email: CONTACTS.forklift.email,
+        availableLanguage: ["English", "Malay", "Chinese"],
+      },
+      {
+        "@type": "ContactPoint",
+        contactType: "Office & General Enquiries",
+        telephone: CONTACTS.general.phoneDisplay,
+        email: COMPANY_INFO.secondaryEmail,
+        availableLanguage: ["English", "Malay", "Chinese"],
+      },
+    ],
     knowsAbout: [
       "Forklift Rental (2T–23T)",
       "Machinery Shifting and Factory Moving",

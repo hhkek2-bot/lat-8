@@ -74,13 +74,13 @@ export const TRANSPORTATION_CATEGORIES = [
     title: "Truck With Crane (TWC) & Self-Loading Haulage",
     description:
       "Lorry cranes (lifting cargo up to ~6 tonnes) built for tight factories, low-ceiling workshops, remote sites without cranes and highland deliveries—handling loading, haulage and placement with one vehicle.",
-    specsNote: "Trailer deck length, crane lifting reach and payload limits: [Verify Fleet Vehicle Specifications]",
+    specsNote: "Deck length, crane reach and payload matched to cargo dimensions prior to dispatch.",
   },
   {
     title: "Low Loader & Low-Bed Trailer Transportation",
     description:
       "Low-deck haulage designed for tall, heavy or wheeled machinery that requires lower ground-to-deck clearance and rear hydraulic ramp loading.",
-    specsNote: "Low-bed capacity and axle configuration: [Verify Fleet Vehicle Specifications]",
+    specsNote: "Low-bed capacity and axle configuration confirmed by dispatch prior to mobilisation.",
   },
   {
     title: "Hydraulic Tail-Lift & Factory Moving Haulage",

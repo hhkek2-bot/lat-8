@@ -15,17 +15,21 @@ declare global {
 }
 
 export const GA_MEASUREMENT_ID =
-  process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim() || "";
+  process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim() || "G-9JKHKD5H5R";
 
 export const GSC_VERIFICATION =
   process.env.NEXT_PUBLIC_GSC_VERIFICATION?.trim() || "";
 
-export const CONSENT_STORAGE_KEY = "hfl_analytics_consent_v1";
-
-export function trackContactClick(payload: ContactClickPayload): void {
+export function trackAnalyticsEvent(
+  eventName: string,
+  params?: Record<string, string | number | boolean>
+): void {
   if (typeof window === "undefined") return;
   if (typeof window.gtag !== "function") return;
+  window.gtag("event", eventName, params || {});
+}
 
+export function trackContactClick(payload: ContactClickPayload): void {
   const eventName =
     payload.channel === "whatsapp"
       ? "whatsapp_click"
@@ -33,7 +37,7 @@ export function trackContactClick(payload: ContactClickPayload): void {
         ? "phone_click"
         : "email_click";
 
-  window.gtag("event", eventName, {
+  trackAnalyticsEvent(eventName, {
     event_category: "lead_enquiry",
     department: payload.department,
     ui_location: payload.location,

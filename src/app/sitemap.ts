@@ -13,7 +13,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/about-us/", priority: 0.8, changeFrequency: "monthly" as const },
     { path: "/blog/", priority: 0.8, changeFrequency: "weekly" as const },
     { path: "/contact-us/", priority: 0.9, changeFrequency: "monthly" as const },
-    { path: "/privacy-policy/", priority: 0.3, changeFrequency: "yearly" as const },
+    { path: "/ms/", priority: 0.85, changeFrequency: "weekly" as const },
+    { path: "/ms/forklift-rental/", priority: 0.85, changeFrequency: "weekly" as const },
+    { path: "/ms/transportation/", priority: 0.8, changeFrequency: "monthly" as const },
+    { path: "/zh/", priority: 0.85, changeFrequency: "weekly" as const },
+    { path: "/zh/forklift-rental/", priority: 0.85, changeFrequency: "weekly" as const },
+    { path: "/zh/transportation/", priority: 0.8, changeFrequency: "monthly" as const },
     ...BLOG_POSTS.map((post) => ({
       path: `/blog/${post.slug}/`,
       priority: 0.7,
@@ -21,7 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   ];
 
-  const lastModified = new Date("2026-12-10");
+  const lastModified = new Date("2026-12-14");
 
   return routes.map((route) => ({
     url: `${SITE_URL}${route.path}`,
