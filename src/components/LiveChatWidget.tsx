@@ -139,6 +139,7 @@ export function LiveChatWidget() {
           aria-expanded={false}
           className="group flex items-center gap-2.5 rounded-full border-2 border-[#DC251D] bg-white p-1.5 shadow-[0_14px_38px_rgba(15,23,42,0.22)] transition-transform hover:scale-[1.03] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#DC251D] sm:pr-4"
         >
+          <span className="sr-only">Live Chat Equipment AI</span>
           <span className="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-full bg-slate-100 p-1.5">
             <Image
               src={COMPANY_INFO.logoPath}
@@ -148,7 +149,7 @@ export function LiveChatWidget() {
               className="h-auto w-full object-contain"
             />
           </span>
-          <span className="hidden text-left sm:block">
+          <span aria-hidden="true" className="hidden text-left sm:block">
             <span className="block text-[11px] font-bold uppercase tracking-wider text-[#B91C1C]">
               Live Chat
             </span>
