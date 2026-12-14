@@ -87,10 +87,10 @@ export default function TransportationPage() {
                   Combined Forklift &amp; Trailer Coordination
                 </h2>
                 <p className="mt-3 text-sm leading-relaxed text-slate-700 sm:text-base">
-                  Because we run both heavy-duty forklifts (6T–15T) and trailer haulage in-house,
-                  we can coordinate machine loading at origin, low-bed transport across{" "}
+                  Because we run both forklifts (2T–23T) and trailer haulage in-house, we can
+                  coordinate machine loading at origin, low-bed transport across{" "}
                   {SERVICE_AREAS.primaryAreas.slice(0, 5).join(", ")} and unloading at destination
-                  under a single schedule—reducing site waiting time between separate contractors.
+                  under a single schedule—reducing site waiting time during factory moves.
                 </p>
               </div>
               <div className="flex flex-wrap gap-3 lg:col-span-4 lg:justify-end">

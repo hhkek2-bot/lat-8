@@ -46,9 +46,12 @@ export function EquipmentDetailBlock({ unit }: EquipmentDetailBlockProps) {
 
         <div className="lg:col-span-7">
           <div className="flex flex-wrap items-baseline justify-between gap-3 border-b border-slate-200 pb-4">
+            <p className="text-xs font-bold uppercase tracking-wider text-red-700">
+              {unit.tonnageAbove}
+            </p>
             <h2
               id={`heading-${unit.slug}`}
-              className="font-display text-3xl font-bold text-slate-950 sm:text-4xl"
+              className="mt-1 font-display text-3xl font-bold text-slate-950 sm:text-4xl"
             >
               {unit.title}
             </h2>

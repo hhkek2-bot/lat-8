@@ -11,14 +11,14 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Industrial Lifting & Logistics Guides | Lian Ann Transport",
   description:
-    "Practical guides on choosing 6T–15T heavy-duty forklifts, low loader vs lorry crane transport, and machinery storage planning in Selangor and the Klang Valley.",
+    "Practical guides on choosing 2T–23T forklifts for machinery shifting, low loader vs lorry crane transport, and storage planning in Selangor and the Klang Valley.",
   alternates: {
     canonical: `${SITE_URL}/blog/`,
   },
   openGraph: {
     title: "Industrial Lifting & Logistics Guides | Lian Ann Transport",
     description:
-      "Practical guides on choosing 6T–15T heavy-duty forklifts, low loader vs lorry crane transport, and machinery storage planning in Selangor.",
+      "Practical guides on choosing 2T–23T forklifts for machinery shifting, low loader vs lorry crane transport, and storage planning in Selangor.",
     url: `${SITE_URL}/blog/`,
     locale: "en_MY",
     type: "website",

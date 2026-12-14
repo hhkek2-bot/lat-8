@@ -4,6 +4,7 @@ export interface ForkliftCategory {
   id: string;
   slug: string;
   tonnageLabel: string;
+  tonnageAbove: string;
   title: string;
   homeSummary: string;
   shortSummary: string;
@@ -30,16 +31,49 @@ export const FORKLIFT_SELECTION_NOTE =
 
 export const FORKLIFT_CATEGORIES: ForkliftCategory[] = [
   {
+    id: "2-5-ton",
+    slug: "2-5-ton",
+    tonnageLabel: "2T–5T",
+    tonnageAbove: "2T to 5T Class",
+    title: "2T–5T Forklift",
+    homeSummary: "For indoor warehouse shifting, container unstuffing and compact moving.",
+    shortSummary:
+      "Compact and standard forklifts from 2 tonnes onward for indoor factory aisles, shophouses, container entry and light-to-medium shifting jobs.",
+    mediaKey: "fleet2t5t",
+    whatsappPreset:
+      "Hi, I would like to enquire about renting a 2T to 5T forklift for shifting or moving. Could you assist me?",
+    specs: {
+      brand: "TCM / Fleet Verified Units [Confirm 2T–5T Make(s)]",
+      model: "[Verify 2T–5T Model Code(s)]",
+      ratedCapacity: "2,000 – 5,000 kg (nominal)",
+      loadCentre: "[Verify Spec — e.g. 500 mm / 600 mm]",
+      maxLiftHeight: "[Verify Mast Lift Height]",
+      mastType: "[Verify Mast Configuration / Low-Clearance Container Mast]",
+      fuelType: "Diesel / Electric / LPG [Verify Per Unit]",
+      forkDimensions: "[Verify Fork Length & Section]",
+      equipmentDimensions: "[Verify Overall L × W × H]",
+      rentalArrangements: "Daily & Monthly Rental",
+    },
+    suitableApplications: [
+      "Indoor warehouse shifting and palletised stock movement",
+      "Container stuffing and unstuffing with low-clearance masts",
+      "Light workshop machinery moving and factory floor positioning",
+      "Short-term event, exhibition and shophouse unloading",
+    ],
+    notes: FORKLIFT_SELECTION_NOTE,
+  },
+  {
     id: "6-ton",
     slug: "6-ton",
     tonnageLabel: "6T",
+    tonnageAbove: "6 Tonne Class",
     title: "6 Ton Forklift",
-    homeSummary: "For factory lines, pallets and mid-weight machinery.",
+    homeSummary: "For factory shifting, crated equipment and mid-weight machinery moves.",
     shortSummary:
-      "Practical entry point into heavy-duty industrial lifting for factory lines, mid-weight machinery and palletised bulk loads.",
+      "Practical heavy-duty forklift for factory machinery shifting, crated industrial goods and palletised bulk moving.",
     mediaKey: "fleet6t",
     whatsappPreset:
-      "Hi, I would like to enquire about renting a 6-tonne heavy-duty forklift. Could you assist me?",
+      "Hi, I would like to enquire about renting a 6-tonne forklift for shifting or moving. Could you assist me?",
     specs: {
       brand: "TCM / Fleet Verified Units [Confirm 6T Make(s)]",
       model: "[Verify 6T Model Code(s)]",
@@ -53,10 +87,10 @@ export const FORKLIFT_CATEGORIES: ForkliftCategory[] = [
       rentalArrangements: "Daily & Monthly Rental",
     },
     suitableApplications: [
-      "Factory production machinery and press handling",
-      "Heavy palletised materials, steel bundles and timber packs",
-      "Container yard and loading bay cargo transfer",
-      "Short-term shutdown maintenance and plant installation",
+      "Factory production line shifting and machinery positioning",
+      "Heavy palletised materials, timber packs and crated cargo moving",
+      "Loading bay and warehouse cargo transfer",
+      "Short-term plant maintenance and equipment installation",
     ],
     notes: FORKLIFT_SELECTION_NOTE,
   },
@@ -64,13 +98,14 @@ export const FORKLIFT_CATEGORIES: ForkliftCategory[] = [
     id: "8-ton",
     slug: "8-ton",
     tonnageLabel: "8T",
+    tonnageAbove: "8 Tonne Class",
     title: "8 Ton Forklift",
-    homeSummary: "For steel, moulds and heavier factory loads.",
+    homeSummary: "For machine moving, industrial moulds and heavier factory shifting.",
     shortSummary:
-      "Built for heavier industrial loads where standard 5-tonne units fall short on rated capacity or load-centre margin.",
+      "Built for heavier machinery shifting and equipment moving where standard 5-tonne units fall short on rated capacity or load-centre margin.",
     mediaKey: "fleet8t",
     whatsappPreset:
-      "Hi, I would like to enquire about renting an 8-tonne heavy-duty forklift. Could you assist me?",
+      "Hi, I would like to enquire about renting an 8-tonne forklift for shifting or moving. Could you assist me?",
     specs: {
       brand: "TCM (incl. 7T–8T heavy yard units)",
       model: "[Verify 8T Model Code(s)]",
@@ -84,10 +119,10 @@ export const FORKLIFT_CATEGORIES: ForkliftCategory[] = [
       rentalArrangements: "Daily & Monthly Rental",
     },
     suitableApplications: [
-      "Steel fabrication, metal coils and structural beams",
+      "Factory machinery shifting and production equipment relocation",
       "Industrial moulds, dies and heavy manufacturing components",
-      "Heavy crated cargo unloading from flatbed trailers",
-      "Ongoing yard and warehouse material handling contracts",
+      "Heavy crated machinery unloading from flatbed and low-bed trailers",
+      "Ongoing factory and warehouse shifting contracts",
     ],
     notes: FORKLIFT_SELECTION_NOTE,
   },
@@ -95,13 +130,14 @@ export const FORKLIFT_CATEGORIES: ForkliftCategory[] = [
     id: "10-ton",
     slug: "10-ton",
     tonnageLabel: "10T",
+    tonnageAbove: "10 Tonne Class",
     title: "10 Ton Forklift",
-    homeSummary: "For steel yards, plant moves and port cargo.",
+    homeSummary: "For large plant shifting, CNC machines and factory relocations.",
     shortSummary:
-      "High-capacity diesel forklift suited to steel yards, engineering contractors, ports and large plant relocations.",
+      "High-capacity diesel forklift suited to heavy machinery shifting, factory relocations, long-fork handling and major equipment moves.",
     mediaKey: "fleet10t",
     whatsappPreset:
-      "Hi, I would like to enquire about renting a 10-tonne heavy-duty forklift. Could you assist me?",
+      "Hi, I would like to enquire about renting a 10-tonne forklift for shifting or moving. Could you assist me?",
     specs: {
       brand: "TCM",
       model: "FD100Z / FD100Z8",
@@ -115,10 +151,10 @@ export const FORKLIFT_CATEGORIES: ForkliftCategory[] = [
       rentalArrangements: "Daily & Monthly Rental",
     },
     suitableApplications: [
-      "Heavy steel plates, billets, pipes and precast concrete elements",
-      "CNC machinery, transformers and industrial plant equipment",
-      "Port Klang and freight forwarding heavy cargo handling",
-      "Multi-day or monthly heavy industrial site operations",
+      "Full factory relocation and heavy machinery shifting",
+      "CNC machinery, injection moulding machines and transformers",
+      "Containerised heavy cargo unstuffing and yard moving",
+      "Multi-day or monthly industrial site moving operations",
     ],
     notes: FORKLIFT_SELECTION_NOTE,
   },
@@ -126,16 +162,17 @@ export const FORKLIFT_CATEGORIES: ForkliftCategory[] = [
     id: "15-ton",
     slug: "15-ton",
     tonnageLabel: "15T",
+    tonnageAbove: "15 Tonne Class",
     title: "15 Ton Forklift",
-    homeSummary: "For oversized machinery and heavy industrial plant.",
+    homeSummary: "For oversized production machinery and heavy plant shifting.",
     shortSummary:
-      "High-tonnage heavy diesel forklift in our rental range for oversized industrial plant, heavy steel and port-linked cargo (with 16T–23T units also available upon enquiry).",
+      "High-tonnage heavy diesel forklift for moving oversized production plant, heavy industrial machinery and large factory equipment.",
     mediaKey: "fleet15t",
     whatsappPreset:
-      "Hi, I would like to enquire about renting a 15-tonne heavy-duty forklift. Could you assist me?",
+      "Hi, I would like to enquire about renting a 15-tonne forklift for shifting or moving. Could you assist me?",
     specs: {
-      brand: "TCM (plus Hyster & Komatsu 16T–23T class units)",
-      model: "FD150S-3 (also Hyster H16.00XL, Komatsu FD160E-6, TCM FD230-2)",
+      brand: "TCM",
+      model: "FD150S-3",
       ratedCapacity: "15,000 kg (nominal)",
       loadCentre: "[Verify Spec — e.g. 600 mm / 900 mm]",
       maxLiftHeight: "[Verify Mast Lift Height]",
@@ -146,10 +183,74 @@ export const FORKLIFT_CATEGORIES: ForkliftCategory[] = [
       rentalArrangements: "Daily & Monthly Rental",
     },
     suitableApplications: [
-      "Oversized production machinery and heavy industrial vessels",
-      "High-tonnage steel coils, heavy structural assemblies and blocks",
-      "Low-bed trailer loading and unloading of major plant equipment",
-      "Large-scale engineering, shipyard and port-adjacent operations",
+      "Oversized production machinery and industrial plant shifting",
+      "Heavy generator, compressor and chiller positioning",
+      "Low-bed trailer loading and unloading during factory moves",
+      "Large-scale engineering and industrial equipment installation",
+    ],
+    notes: FORKLIFT_SELECTION_NOTE,
+  },
+  {
+    id: "18-ton",
+    slug: "18-ton",
+    tonnageLabel: "18T",
+    tonnageAbove: "18 Tonne Class",
+    title: "18 Ton Forklift",
+    homeSummary: "For high-tonnage machinery shifting and extra-heavy factory moves.",
+    shortSummary:
+      "Extra-heavy forklift class bridging 15T to 23T requirements for major machinery shifting, heavy factory press moves and high-load-centre equipment.",
+    mediaKey: "fleet18t",
+    whatsappPreset:
+      "Hi, I would like to enquire about renting an 18-tonne forklift for heavy machinery shifting. Could you assist me?",
+    specs: {
+      brand: "Hyster / Komatsu / TCM (16T–18T class units)",
+      model: "Hyster H16.00XL / Komatsu FD160E-6 [Verify 18T Spec]",
+      ratedCapacity: "18,000 kg (nominal)",
+      loadCentre: "[Verify Spec — e.g. 900 mm / 1,200 mm]",
+      maxLiftHeight: "[Verify Mast Lift Height]",
+      mastType: "[Verify Mast Configuration]",
+      fuelType: "Diesel",
+      forkDimensions: "[Verify Fork Length & Section]",
+      equipmentDimensions: "[Verify Overall L × W × H]",
+      rentalArrangements: "Daily & Monthly Rental",
+    },
+    suitableApplications: [
+      "Extra-heavy factory machinery shifting and press installation",
+      "Long-load-centre industrial equipment moving where 15T is at limit",
+      "Coordinated low-loader unloading and indoor bay placement",
+      "Plant expansion, turnkey factory move and shutdown operations",
+    ],
+    notes: FORKLIFT_SELECTION_NOTE,
+  },
+  {
+    id: "23-ton",
+    slug: "23-ton",
+    tonnageLabel: "23T",
+    tonnageAbove: "23 Tonne Class",
+    title: "23 Ton Forklift",
+    homeSummary: "Maximum 23T capacity for major plant shifting and heavy industrial moves.",
+    shortSummary:
+      "Top-capacity 23-tonne diesel forklift in our fleet for moving the heaviest factory machinery, industrial vessels and major plant equipment.",
+    mediaKey: "fleet23t",
+    whatsappPreset:
+      "Hi, I would like to enquire about renting the 23-tonne forklift for heavy machinery shifting. Could you assist me?",
+    specs: {
+      brand: "TCM",
+      model: "FD230-2",
+      ratedCapacity: "23,000 kg (nominal)",
+      loadCentre: "[Verify Spec — e.g. 900 mm / 1,200 mm]",
+      maxLiftHeight: "[Verify Mast Lift Height]",
+      mastType: "[Verify Mast Configuration]",
+      fuelType: "Diesel",
+      forkDimensions: "[Verify Fork Length & Section]",
+      equipmentDimensions: "[Verify Overall L × W × H]",
+      rentalArrangements: "Daily & Monthly Rental",
+    },
+    suitableApplications: [
+      "Heavy plant machinery shifting and complete production line moves",
+      "Extra-heavy presses, boilers, transformers and industrial vessels",
+      "Direct low-loader transfer and precision factory floor positioning",
+      "High-tonnage industrial projects across Selangor and the Klang Valley",
     ],
     notes: FORKLIFT_SELECTION_NOTE,
   },

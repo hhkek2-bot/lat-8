@@ -56,10 +56,10 @@ export default function AboutUsPage() {
               </p>
               <ul className="mt-4 space-y-2.5 border-l-2 border-[#DC251D] pl-4 text-[15px] leading-relaxed text-slate-800">
                 <li>
-                  <strong>Heavy &amp; Special Forklifts:</strong> Specialising above 5 tonnes
-                  (6T, 8T, 10T, 12T and 15T+, with up to 20T–25T capacity upon enquiry), including
-                  low-clearance container-entry forklifts with long forks (up to 72 inches) and
-                  20-foot high-lift units.
+                  <strong>Forklifts From 2T to 23T:</strong> Full operational lineup from 2T–5T
+                  compact/standard units up through 6T, 8T, 10T, 15T, 18T and 23T heavy forklifts,
+                  including low-clearance container-entry forklifts with long forks (up to 72 inches)
+                  and 20-foot high-lift units for machinery shifting and factory moving.
                 </li>
                 <li>
                   <strong>Truck-With-Crane (TWC) Self-Loading Fleet:</strong> Combining lorry and

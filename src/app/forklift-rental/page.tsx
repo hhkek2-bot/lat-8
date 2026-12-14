@@ -21,11 +21,11 @@ export default function ForkliftRentalPage() {
   ]);
 
   const serviceJsonLd = buildServiceJsonLd({
-    name: "Heavy-Duty Forklift Rental in Selangor (6T–15T)",
-    serviceType: "Heavy-Duty Forklift Rental",
+    name: "Forklift Rental in Selangor (2T–23T)",
+    serviceType: "Industrial Forklift Rental & Machinery Shifting",
     description:
-      "Daily and monthly rental of 6-tonne, 8-tonne, 10-tonne and 15-tonne heavy-duty forklifts across Selangor and the Klang Valley.",
-    path: "/forklift-rental",
+      "Daily and monthly rental of 2T–5T, 6T, 8T, 10T, 15T, 18T and 23T forklifts for machinery shifting and factory moving across Selangor and the Klang Valley.",
+    path: "/forklift-rental/",
   });
 
   const faqJsonLd = buildFaqJsonLd(FORKLIFT_FAQS);
@@ -33,8 +33,8 @@ export default function ForkliftRentalPage() {
   return (
     <>
       <PageHeader
-        title="Heavy-Duty Forklift Rental in Selangor"
-        description="We specialise in heavy-duty forklifts above 5 tonnes—covering 6T, 8T, 10T and 15T units for daily and monthly industrial operations across Selangor and the Klang Valley."
+        title="Forklift Rental in Selangor (2T–23T)"
+        description="Full forklift fleet from 2 tonnes onward up to 23 tonnes—covering 2T–5T, 6T, 8T, 10T, 15T, 18T and 23T units for daily and monthly machinery shifting and moving across Selangor and the Klang Valley."
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Forklift Rental" },
@@ -69,11 +69,11 @@ export default function ForkliftRentalPage() {
           <div className="grid grid-cols-1 gap-8 border-b border-slate-200 pb-12 md:grid-cols-3">
             <div>
               <h2 className="font-display text-xl font-bold text-slate-950">
-                Daily &amp; Short-Term Rental
+                Daily &amp; Short-Term Shifting
               </h2>
               <p className="mt-2 text-[15px] leading-relaxed text-slate-700">
-                Suitable for container unstuffing, machine positioning, factory maintenance shutdowns
-                and one-off heavy lifting jobs.
+                Suitable for factory machine shifting, equipment moving, container unstuffing and
+                scheduled maintenance shutdowns.
               </p>
             </div>
             <div>
@@ -81,7 +81,7 @@ export default function ForkliftRentalPage() {
                 Monthly &amp; Ongoing Rental
               </h2>
               <p className="mt-2 text-[15px] leading-relaxed text-slate-700">
-                Consistent heavy-capacity coverage for manufacturing plants, steel yards, timber
+                Consistent 2T–23T capacity coverage for manufacturing plants, warehouses, timber
                 depots and logistics hubs without capital outlay.
               </p>
             </div>
@@ -119,8 +119,8 @@ export default function ForkliftRentalPage() {
       />
 
       <CtaBanner
-        heading="Need a 6T to 15T Forklift on Site?"
-        description="Message or call our Forklift Rental desk with your load weight, lifting height, site location and preferred dates."
+        heading="Need a 2T to 23T Forklift on Site?"
+        description="Message or call our team with your load weight, dimensions, site location and preferred moving dates."
         contact={CONTACTS.forklift}
         whatsappLabel="Enquire About Forklift Rental"
         location="forklift_page_cta"

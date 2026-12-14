@@ -32,9 +32,9 @@ export function Footer() {
               </span>
             </Link>
             <p className="mt-4 text-[15px] leading-relaxed text-slate-200">
-              {COMPANY_INFO.legalName} ({COMPANY_INFO.registrationNo}) provides heavy-duty forklift
-              rental above 5 tonnes (6T–15T+), low loaders, truck with crane (TWC), hydraulic
-              tail-lifts and industrial warehousing.
+              {COMPANY_INFO.legalName} ({COMPANY_INFO.registrationNo}) provides forklifts from 2T
+              to 23T, machinery shifting, low loaders, truck with crane (TWC), hydraulic tail-lifts
+              and industrial warehousing.
             </p>
             <p className="mt-3 text-[13px] text-slate-300">
               {COMPANY_INFO.coverageStatement}
@@ -66,18 +66,18 @@ export function Footer() {
             <ul className="mt-4 space-y-2.5 text-[15px]">
               <li>
                 <Link
-                  href="/forklift-rental/#6-ton"
+                  href="/forklift-rental/#2-5-ton"
                   className="text-slate-300 transition-colors hover:text-red-400"
                 >
-                  6 Ton Forklift Rental
+                  2T–5T Forklift Rental
                 </Link>
               </li>
               <li>
                 <Link
-                  href="/forklift-rental/#8-ton"
+                  href="/forklift-rental/#6-ton"
                   className="text-slate-300 transition-colors hover:text-red-400"
                 >
-                  8 Ton Forklift Rental
+                  6 Ton &amp; 8 Ton Forklifts
                 </Link>
               </li>
               <li>
@@ -85,15 +85,15 @@ export function Footer() {
                   href="/forklift-rental/#10-ton"
                   className="text-slate-300 transition-colors hover:text-red-400"
                 >
-                  10 Ton Forklift Rental
+                  10 Ton &amp; 15 Ton Forklifts
                 </Link>
               </li>
               <li>
                 <Link
-                  href="/forklift-rental/#15-ton"
+                  href="/forklift-rental/#18-ton"
                   className="text-slate-300 transition-colors hover:text-red-400"
                 >
-                  15 Ton Forklift Rental
+                  18 Ton &amp; 23 Ton Forklifts
                 </Link>
               </li>
               <li>

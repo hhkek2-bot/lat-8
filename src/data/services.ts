@@ -22,15 +22,15 @@ export const CORE_SERVICES: CoreService[] = [
   {
     id: "forklift-rental",
     pillar: "LIFT",
-    title: "Heavy-Duty Forklift Rental",
+    title: "Forklift Rental (2T–23T)",
     href: "/forklift-rental/",
     mediaKey: "serviceForklift",
     contactKey: "forklift",
     shortDescription:
-      "6T, 8T, 10T and 15T heavy forklifts for daily and monthly industrial rental.",
+      "2T to 23T forklifts for daily and monthly machinery shifting, moving and factory operations.",
     ctaLabel: "Enquire About Forklift Rental",
     highlights: [
-      "Specialised in heavy-duty capacities above 5 tonnes",
+      "Full tonnage range from 2T onward up to 23T",
       "Daily and monthly rental options",
       "Fleet of more than 100 operational units",
     ],
@@ -43,11 +43,11 @@ export const CORE_SERVICES: CoreService[] = [
     mediaKey: "serviceTransport",
     contactKey: "transportation",
     shortDescription:
-      "Low-bed trailers, lorry cranes and cargo haulage across Selangor and Klang Valley.",
+      "Low-bed trailers, lorry cranes and cargo haulage for machinery moving across Selangor and Klang Valley.",
     ctaLabel: "Contact Our Transportation Team",
     highlights: [
       "Trailer and low-bed trailer haulage",
-      "Heavy machinery and industrial equipment moves",
+      "Heavy machinery shifting and equipment moves",
       "Coordinated delivery alongside rental forklifts",
     ],
   },
@@ -64,7 +64,7 @@ export const CORE_SERVICES: CoreService[] = [
     highlights: [
       "Machinery, equipment and industrial goods storage",
       "Short-term and long-term storage arrangements",
-      "Heavy-duty forklift loading and unloading support",
+      "Forklift loading and unloading support",
     ],
   },
 ];
@@ -83,9 +83,9 @@ export const TRANSPORTATION_CATEGORIES = [
     specsNote: "Low-bed capacity and axle configuration: [Verify Fleet Vehicle Specifications]",
   },
   {
-    title: "Hydraulic Tail-Lift & Factory Cargo Haulage",
+    title: "Hydraulic Tail-Lift & Factory Moving Haulage",
     description:
-      "Point-to-point road transport for manufacturing machinery, plant equipment and palletised loads—supported by hydraulic tail-lifts, hydraulic pallet trucks, roller skates and jacks where ground-level handling is required.",
+      "Point-to-point road transport for manufacturing machinery, plant shifting and palletised loads—supported by hydraulic tail-lifts, hydraulic pallet trucks, roller skates and jacks where ground-level handling is required.",
     specsNote: "Route assessment and loading requirements confirmed prior to dispatch.",
   },
   {
@@ -115,17 +115,17 @@ export const STORAGE_CAPABILITIES = [
   {
     title: "Short-Term & Long-Term Arrangements",
     description:
-      "Flexible storage durations matched to project timelines, container clearance schedules or seasonal factory overflow.",
+      "Flexible storage durations matched to factory shifting timelines, equipment delivery schedules or seasonal overflow.",
   },
   {
     title: "Loading & Unloading Support",
     description:
-      "Direct access to heavy-duty forklifts (6T–15T) for safe, efficient handling when cargo arrives or departs.",
+      "Direct access to forklifts from 2T to 23T for safe, efficient handling when machinery or cargo arrives or departs.",
   },
   {
     title: "Transportation Coordination",
     description:
-      "In-house trailer and low-bed transport coordination so goods move cleanly between port, warehouse and factory floor.",
+      "In-house trailer and low-bed transport coordination so machinery moves cleanly between your factory floor, site and our warehouse.",
   },
 ] as const;
 
@@ -133,17 +133,17 @@ export const FORKLIFT_FAQS: FAQItem[] = [
   {
     question: "What forklift capacities are available for rental?",
     answer:
-      "We specialise in heavy-duty forklifts above 5 tonnes, covering 6-tonne, 8-tonne, 10-tonne and 15-tonne capacities within a fleet of more than 100 units.",
+      "We supply forklifts from 2 tonnes onward up to 23 tonnes—covering 2T–5T compact/standard units as well as 6T, 8T, 10T, 15T, 18T and 23T heavy-duty models within a fleet of more than 100 units.",
   },
   {
     question: "Can I rent a forklift on a daily basis?",
     answer:
-      "Yes. Daily forklift rental is available for short-term factory tasks, machinery unloading, container jobs and scheduled maintenance work, subject to unit availability and transport scheduling.",
+      "Yes. Daily forklift rental is available for factory shifting, machinery moving, container unstuffing and scheduled maintenance work, subject to unit availability and transport scheduling.",
   },
   {
     question: "Is monthly forklift rental available?",
     answer:
-      "Yes. Monthly forklift rental is available for ongoing factory, warehouse, port-adjacent and industrial yard operations.",
+      "Yes. Monthly forklift rental is available for ongoing factory, warehouse, manufacturing plant and industrial yard operations.",
   },
   {
     question: "What information is needed to recommend a suitable forklift?",
@@ -153,7 +153,7 @@ export const FORKLIFT_FAQS: FAQItem[] = [
   {
     question: "Which areas do you serve?",
     answer:
-      "We serve Selangor, the Klang Valley and surrounding industrial regions, including Shah Alam, Klang, Port Klang, Bukit Raja, Pulau Indah, Subang, Puchong, Rawang, Meru, Kapar, Banting and Kuala Lumpur. Extended coverage to Nilai, Seremban and Negeri Sembilan is subject to confirmation.",
+      "We serve Selangor, the Klang Valley and surrounding industrial regions, including Shah Alam, Klang, Bukit Raja, Pulau Indah, Subang, Puchong, Rawang, Meru, Kapar, Banting and Kuala Lumpur. Extended coverage to Nilai, Seremban and Negeri Sembilan is subject to confirmation.",
   },
   {
     question: "Can you arrange delivery of the forklift to our site?",
@@ -166,12 +166,12 @@ export const TRANSPORTATION_FAQS: FAQItem[] = [
   {
     question: "Do you provide low-bed trailer transportation?",
     answer:
-      "Yes. We provide both standard trailer transportation and low-bed trailer transportation for heavy machinery, industrial equipment and oversized cargo across Selangor and the Klang Valley.",
+      "Yes. We provide both standard trailer transportation and low-bed trailer transportation for heavy machinery shifting, industrial equipment and oversized cargo across Selangor and the Klang Valley.",
   },
   {
-    question: "Can transportation be arranged together with heavy forklift rental?",
+    question: "Can transportation be arranged together with forklift rental?",
     answer:
-      "Yes. Many customers arrange low-bed trailer haulage alongside a 6T–15T forklift at the origin or destination site so loading, transport and unloading are coordinated under one team.",
+      "Yes. Many customers arrange low-bed trailer haulage alongside a 2T–23T forklift at the origin or destination site so loading, moving and unloading are coordinated under one team.",
   },
   {
     question: "What details are needed for a transportation enquiry?",
@@ -184,12 +184,12 @@ export const STORAGE_FAQS: FAQItem[] = [
   {
     question: "Do you provide machinery and industrial goods storage?",
     answer:
-      "Yes. We offer short-term and long-term storage and warehousing solutions for industrial machinery, contractor equipment and heavy commercial goods.",
+      "Yes. We offer short-term and long-term storage and warehousing solutions for industrial machinery, contractor equipment and commercial goods.",
   },
   {
     question: "Is forklift handling included for incoming and outgoing cargo?",
     answer:
-      "Loading and unloading support using our heavy-duty forklift fleet, together with trailer or low-bed transportation coordination, can be arranged as part of your storage scope.",
+      "Loading and unloading support using our 2T–23T forklift fleet, together with trailer or low-bed transportation coordination, can be arranged as part of your storage scope.",
   },
   {
     question: "What facility specifications are confirmed prior to storage?",

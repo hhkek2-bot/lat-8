@@ -43,8 +43,8 @@ export default function HomePage() {
               Heavy-Duty Forklift Rental &amp; Industrial Solutions
             </h1>
             <p className="mt-5 text-base leading-relaxed text-slate-100 sm:text-lg">
-              Heavy forklifts from 6 to 15 tonnes, low-bed trailers, lorry cranes and storage across
-              Selangor and the Klang Valley.
+              Forklifts from 2T to 23T for machinery shifting and factory moving, plus low-bed
+              trailers, lorry cranes and storage across Selangor and the Klang Valley.
             </p>
             <p className="mt-4 text-base font-bold tracking-wide text-red-400">
               Lift. Move. Store.
@@ -110,7 +110,7 @@ export default function HomePage() {
                 Our Forklift Fleet
               </h2>
               <p className="mt-2.5 text-base leading-relaxed text-slate-700 sm:text-[17px]">
-                6T to 15T heavy forklifts for daily and monthly hire.
+                Forklifts from 2T onward up to 23T for daily and monthly shifting and moving.
               </p>
             </div>
             <Link

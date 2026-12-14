@@ -118,7 +118,7 @@ export default function ContactUsPage() {
               <p className="mt-4 text-[15px] leading-relaxed text-slate-800">
                 Our main operations yard and office are located at{" "}
                 <strong className="text-slate-950">{COMPANY_INFO.address.full}</strong>, providing
-                direct access to Shah Alam, Klang, Port Klang and the wider Klang Valley.
+                direct access to Shah Alam, Klang, Subang, Puchong and the wider Klang Valley.
               </p>
               <div className="mt-4">
                 <a

@@ -12,7 +12,7 @@ export const MEDIA_ASSETS = {
   heroFleet: {
     id: "hero-fleet",
     src: "/images/hero-fleet.webp",
-    alt: "Lineup of heavy-duty yellow and charcoal TCM dual-wheel forklifts parked under the covered steel bay at the Selangor yard",
+    alt: "Lineup of heavy-duty yellow and charcoal TCM dual-wheel forklifts parked under the covered bay at the Shah Alam yard",
     width: 2400,
     height: 1350,
     sourceType: "genuine",
@@ -36,11 +36,19 @@ export const MEDIA_ASSETS = {
   serviceStorage: {
     id: "service-storage",
     src: "/images/service-storage.webp",
-    alt: "Covered steel warehouse bay storing crated machinery, steel coils and wrapped industrial equipment with forklift handling",
+    alt: "Covered warehouse bay storing crated machinery and wrapped industrial equipment with forklift handling",
     width: 1920,
     height: 1280,
     sourceType: "illustrative",
     captionNote: "Illustrative storage view — replace with dedicated bay photo if preferred.",
+  },
+  fleet2t5t: {
+    id: "fleet-2t-5t",
+    src: "/images/fleet-2t-5t.webp",
+    alt: "Compact 2-to-5-tonne yellow forklift in the covered Shah Alam yard",
+    width: 1600,
+    height: 1200,
+    sourceType: "genuine",
   },
   fleet6t: {
     id: "fleet-6t",
@@ -75,6 +83,22 @@ export const MEDIA_ASSETS = {
     height: 1200,
     sourceType: "illustrative",
     captionNote: "Illustrative 15T class visual — replace with unit photo if required.",
+  },
+  fleet18t: {
+    id: "fleet-18t",
+    src: "/images/fleet-18t.webp",
+    alt: "16-to-18-tonne class heavy-duty yellow forklift with enclosed cab and heavy mast",
+    width: 1600,
+    height: 1200,
+    sourceType: "genuine",
+  },
+  fleet23t: {
+    id: "fleet-23t",
+    src: "/images/fleet-23t.webp",
+    alt: "23-tonne TCM FD230 heavy-duty forklift in the Lian Ann Transport Shah Alam yard",
+    width: 1600,
+    height: 1200,
+    sourceType: "genuine",
   },
   fleet12t: {
     id: "fleet-12t",
@@ -127,7 +151,7 @@ export const MEDIA_ASSETS = {
   warehouseInterior: {
     id: "warehouse-interior",
     src: "/images/warehouse-interior.webp",
-    alt: "Interior concrete bay of industrial storage warehouse with crated machinery, steel pipes and heavy forklift",
+    alt: "Interior concrete bay of industrial storage warehouse with crated machinery, factory equipment and forklift",
     width: 1920,
     height: 1280,
     sourceType: "illustrative",

@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     template: `%s`,
   },
   description:
-    "Heavy-duty forklift rental (6T, 8T, 10T, 15T), trailer & low-bed transportation, and industrial storage & warehousing across Selangor and the Klang Valley.",
+    "Forklift rental from 2T to 23T (including 6T, 8T, 10T, 15T, 18T & 23T), machinery shifting, low-bed transport, lorry cranes and warehousing across Selangor and the Klang Valley.",
   ...(GSC_VERIFICATION
     ? {
         verification: {

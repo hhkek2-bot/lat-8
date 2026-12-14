@@ -21,92 +21,96 @@ interface PageSEOConfig {
 export const PAGE_SEO: Record<PageKey, PageSEOConfig> = {
   home: {
     path: "/",
-    title: `Heavy-Duty Forklift Rental & Industrial Logistics Selangor | ${COMPANY_INFO.displayName}`,
+    title: `Forklift Rental (2T–23T) & Machinery Moving Selangor | ${COMPANY_INFO.displayName}`,
     description:
-      "Heavy-duty forklift rental (6T, 8T, 10T, 15T), trailer & low-bed transportation, and industrial storage & warehousing across Selangor and the Klang Valley.",
+      "Forklift rental from 2T to 23T (including 6T, 8T, 10T, 15T, 18T & 23T), machinery shifting, low-bed transport, lorry cranes and warehousing across Selangor and Klang Valley.",
     keywords: [
-      "heavy-duty forklift rental Selangor",
-      "forklift rental Klang Valley",
-      "6 ton forklift rental",
-      "15 ton forklift rental",
+      "forklift rental Selangor",
+      "heavy-duty forklift rental Klang Valley",
+      "machinery shifting Selangor",
+      "18 ton forklift rental",
+      "23 ton forklift rental",
       "low-bed trailer Selangor",
       "industrial warehousing Selangor",
     ],
   },
   about: {
     path: "/about-us/",
-    title: `About Us | Established Heavy Forklift & Logistics Specialist | ${COMPANY_INFO.displayName}`,
+    title: `About Us (Since 1948) | Heavy Forklift & Logistics | ${COMPANY_INFO.displayName}`,
     description:
-      "Long-established Malaysian heavy-duty forklift rental, trailer transportation and warehousing operator with 100+ fleet units serving Selangor and the Klang Valley.",
+      "Established since 1948 in Selangor. Operating 100+ forklifts (2T–23T), low loaders, lorry cranes and warehousing from Seksyen 36, Shah Alam.",
     keywords: [
+      "Lian Ann Transport 1948",
       "industrial forklift company Selangor",
-      "heavy equipment rental Klang Valley",
-      "forklift fleet 100 units Malaysia",
+      "machinery moving specialist Klang Valley",
     ],
   },
   forkliftRental: {
     path: "/forklift-rental/",
-    title: `Heavy-Duty Forklift Rental in Selangor (6T–15T) | ${COMPANY_INFO.displayName}`,
+    title: `Forklift Rental in Selangor (2T–23T) | ${COMPANY_INFO.displayName}`,
     description:
-      "Rent 6T, 8T, 10T and 15T heavy-duty forklifts on daily or monthly terms in Shah Alam, Klang, Port Klang, Subang, Puchong and across Selangor.",
+      "Rent 2T–5T, 6T, 8T, 10T, 15T, 18T and 23T forklifts for daily or monthly machinery shifting and factory moving in Shah Alam, Klang, Subang, Puchong and across Selangor.",
     keywords: [
-      "heavy-duty forklift rental Selangor",
+      "forklift rental Selangor",
       "forklift rental Shah Alam",
       "forklift rental Klang",
-      "forklift rental Port Klang",
+      "2 ton forklift rental",
       "6 ton forklift rental",
       "8 ton forklift rental",
       "10 ton forklift rental",
       "15 ton forklift rental",
+      "18 ton forklift rental",
+      "23 ton forklift rental",
+      "machinery shifting forklift Selangor",
       "daily forklift rental",
       "monthly forklift rental",
     ],
   },
   transportation: {
     path: "/transportation/",
-    title: `Trailer & Low-Bed Transportation Services Selangor | ${COMPANY_INFO.displayName}`,
+    title: `Trailer, Low-Bed & Lorry Crane Transport Selangor | ${COMPANY_INFO.displayName}`,
     description:
-      "Trailer and low-bed trailer haulage for heavy machinery, industrial equipment and cargo in Selangor and Klang Valley. Direct WhatsApp and telephone dispatch.",
+      "Low loader, trailer and truck-with-crane haulage for machinery shifting, factory moving and industrial equipment across Selangor and the Klang Valley.",
     keywords: [
       "low-bed trailer Selangor",
       "heavy machinery transportation Selangor",
-      "trailer transport Klang Valley",
-      "industrial equipment haulage Port Klang",
+      "factory moving transport Klang Valley",
+      "lorry crane rental Shah Alam",
     ],
   },
   storageWarehousing: {
     path: "/storage-warehousing/",
     title: `Industrial Storage & Warehousing Solutions Selangor | ${COMPANY_INFO.displayName}`,
     description:
-      "Short-term and long-term machinery storage, equipment holding and industrial warehousing in Selangor with heavy forklift loading and transport coordination.",
+      "Short-term and long-term machinery storage, equipment holding and industrial warehousing in Shah Alam, Selangor with 2T–23T forklift loading.",
     keywords: [
       "industrial machinery storage Selangor",
       "warehousing services Selangor",
-      "heavy equipment storage Klang Valley",
+      "equipment storage Shah Alam",
     ],
   },
   contact: {
     path: "/contact-us/",
     title: `Contact Us | Direct WhatsApp & Telephone Enquiries | ${COMPANY_INFO.displayName}`,
     description:
-      "Speak directly with our Forklift Rental, Transportation or Storage & Warehousing desk via WhatsApp or telephone. Serving Selangor and the Klang Valley.",
+      "WhatsApp, call or email our Shah Alam team directly for 2T–23T forklift rental, machinery shifting, transport or storage across Selangor.",
     keywords: [
       "forklift rental contact Selangor",
       "low-bed trailer contact Klang Valley",
-      "machinery storage enquiry Selangor",
+      "machinery shifting enquiry Shah Alam",
     ],
   },
   privacy: {
     path: "/privacy-policy/",
     title: `Privacy Policy | ${COMPANY_INFO.displayName}`,
-    description: `Privacy notice and personal data handling guidelines for ${COMPANY_INFO.displayName}.`,
+    description: `Privacy notice and personal data handling guidelines for ${COMPANY_INFO.legalName}.`,
     keywords: ["privacy policy"],
   },
 };
 
 export function buildPageMetadata(key: PageKey): Metadata {
   const cfg = PAGE_SEO[key];
-  const canonicalUrl = cfg.path === "/" ? SITE_URL : `${SITE_URL}${cfg.path}`;
+  const canonicalUrl = cfg.path === "/" ? `${SITE_URL}/` : `${SITE_URL}${cfg.path}`;
 
   return {
     title: cfg.title,
@@ -137,8 +141,9 @@ export function buildOrganizationJsonLd() {
     "@type": "LocalBusiness",
     name: COMPANY_INFO.displayName,
     legalName: COMPANY_INFO.legalName,
+    foundingDate: "1948",
     description:
-      "Traditional Malaysian industrial equipment rental and logistics company specialising in heavy-duty forklifts above 5 tonnes (6T, 8T, 10T, 15T), trailer and low-bed transportation, and industrial warehousing across Selangor and the Klang Valley.",
+      "Malaysian industrial equipment rental and transport company established since 1948, providing forklifts from 2T to 23T (2T–5T, 6T, 8T, 10T, 15T, 18T, 23T), machinery shifting, low-bed trailers, lorry cranes and warehousing across Selangor and the Klang Valley.",
     url: SITE_URL,
     telephone: CONTACTS.general.phoneDisplay,
     email: COMPANY_INFO.generalEmail,
@@ -156,10 +161,11 @@ export function buildOrganizationJsonLd() {
     })),
     sameAs: [COMPANY_INFO.webstoreUrl],
     knowsAbout: [
-      "Heavy-Duty Forklift Rental (6T–15T)",
+      "Forklift Rental (2T–23T)",
+      "Machinery Shifting and Factory Moving",
       "Daily and Monthly Forklift Rental",
-      "Trailer Transportation",
-      "Low-Bed Trailer Transportation",
+      "Trailer and Low-Bed Trailer Transportation",
+      "Truck With Crane (TWC) Haulage",
       "Industrial Machinery Storage and Warehousing",
     ],
   };
@@ -173,7 +179,7 @@ export function buildBreadcrumbJsonLd(items: Array<{ name: string; path: string 
       "@type": "ListItem",
       position: idx + 1,
       name: item.name,
-      item: item.path === "/" ? SITE_URL : `${SITE_URL}${item.path}`,
+      item: item.path === "/" ? `${SITE_URL}/` : `${SITE_URL}${item.path}`,
     })),
   };
 }

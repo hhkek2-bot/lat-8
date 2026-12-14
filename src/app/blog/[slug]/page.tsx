@@ -131,7 +131,7 @@ export default async function BlogArticlePage({ params }: BlogPostPageProps) {
 
       <CtaBanner
         heading="Plan Your Next Heavy Lift or Haulage Job"
-        description="Speak directly with our Shah Alam team for 6T–15T forklift availability, low-bed transport or storage."
+        description="Speak directly with our Shah Alam team for 2T–23T forklift availability, machinery shifting, low-bed transport or storage."
         contact={CONTACTS.forklift}
         whatsappLabel="WhatsApp +60 17-374 6886"
         location="blog_article_cta"

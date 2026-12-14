@@ -89,16 +89,16 @@ export const CONTACTS: Record<ContactDepartmentKey, ContactPerson> = {
     department: "Forklift Rental",
     shortDepartment: "Forklift Rental",
     contactPerson: "Elias Ping",
-    role: "6T–15T+ Fleet",
+    role: "2T–23T Forklift Fleet",
     phoneDisplay: "+60 17-374 6886",
     phoneHref: "tel:+60173746886",
     secondaryPhoneDisplay: "03-3371 7666",
     secondaryPhoneHref: "tel:+60333717666",
     whatsappNumber: "60173746886",
     whatsappMessage:
-      "Hi Elias, I would like to enquire about heavy-duty forklift rental. Could you assist me?",
+      "Hi Elias, I would like to enquire about forklift rental for shifting or moving. Could you assist me?",
     email: "eliasping72@lianann.com",
-    description: "Daily and monthly heavy forklift rental.",
+    description: "Daily and monthly forklift rental from 2T to 23T.",
   },
   transportation: {
     id: "transportation",
@@ -169,9 +169,9 @@ export const COMPANY_STATS: CompanyStat[] = [
     detail: "Ready for industrial jobs",
   },
   {
-    value: "6T–15T",
-    label: "Heavy Forklifts",
-    detail: "Specialists above 5 tonnes",
+    value: "2T–23T",
+    label: "Forklift Capacities",
+    detail: "From 2T onward up to 23T",
   },
   {
     value: "Daily & Monthly",
@@ -191,7 +191,6 @@ export const SERVICE_AREAS = {
   primaryAreas: [
     "Shah Alam",
     "Klang",
-    "Port Klang",
     "Bukit Raja",
     "Pulau Indah",
     "Subang",

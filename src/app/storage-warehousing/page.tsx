@@ -59,8 +59,8 @@ export default function StorageWarehousingPage() {
               </h2>
               <p className="mt-3 text-base leading-relaxed text-slate-600">
                 Industrial cargo and machinery often arrive before a factory floor is ready or
-                require temporary staging between port clearance and installation. Our storage
-                service pairs space allocation with heavy forklift handling and road haulage.
+                require temporary staging during plant relocation and installation. Our storage
+                service pairs space allocation with forklift shifting and road haulage.
               </p>
 
               <div className="mt-8 grid grid-cols-1 gap-8 sm:grid-cols-2">

@@ -7,7 +7,7 @@ export function GET() {
   const lines = [
     `# ${COMPANY_INFO.displayName}`,
     ``,
-    `> ${COMPANY_INFO.tagline} — Heavy-duty forklift rental (above 5 tonnes: 6T, 8T, 10T, 15T), trailer and low-bed trailer transportation, and industrial storage and warehousing across Selangor and the Klang Valley.`,
+    `> ${COMPANY_INFO.tagline} — Forklift rental from 2T to 23T (2T–5T, 6T, 8T, 10T, 15T, 18T, 23T), machinery shifting, trailer and low-bed trailer transportation, lorry cranes and industrial storage and warehousing across Selangor and the Klang Valley.`,
     ``,
     `## Company Overview`,
     `- Legal Name: ${COMPANY_INFO.legalName}`,
