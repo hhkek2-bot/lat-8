@@ -85,13 +85,13 @@ export const BLOG_POSTS: BlogPost[] = [
           "Load length, width and height (including pallet or timber skid)",
           "Required lifting height and any overhead door or roof clearance limits",
           "Ground surface condition (reinforced concrete slab, asphalt or compacted gravel)",
-          "Rental duration: daily shifting job or monthly factory contract",
+          "Rental duration: daily shifting job, weekly project or monthly factory contract",
         ],
       },
       {
-        heading: "Daily vs Monthly Forklift Rental",
+        heading: "Daily, Weekly vs Monthly Forklift Rental",
         paragraphs: [
-          "Daily rental suits container unstuffing, factory machine shifting, press installation and scheduled shutdown work. Monthly rental suits manufacturing plants, warehouses and distribution yards with continuous moving requirements.",
+          "Daily and weekly rental suits container unstuffing, factory machine shifting, press installation and scheduled shutdown work. Monthly rental suits manufacturing plants, warehouses and distribution yards with continuous moving requirements.",
         ],
       },
     ],

@@ -27,11 +27,11 @@ export const CORE_SERVICES: CoreService[] = [
     mediaKey: "serviceForklift",
     contactKey: "forklift",
     shortDescription:
-      "2T to 23T forklifts for daily and monthly machinery shifting, moving and factory operations.",
+      "2T to 23T forklifts for daily, weekly and monthly machinery shifting, moving and factory operations.",
     ctaLabel: "Enquire About Forklift Rental",
     highlights: [
       "Full tonnage range from 2T onward up to 23T",
-      "Daily and monthly rental options",
+      "Daily, weekly and monthly rental options",
       "Fleet of more than 100 operational units",
     ],
   },
@@ -136,14 +136,9 @@ export const FORKLIFT_FAQS: FAQItem[] = [
       "We supply forklifts from 2 tonnes onward up to 23 tonnes—covering 2T–5T compact/standard units as well as 6T, 8T, 10T, 15T, 18T and 23T heavy-duty models within a fleet of more than 100 units.",
   },
   {
-    question: "Can I rent a forklift on a daily basis?",
+    question: "Can I rent a forklift on a daily, weekly or monthly basis?",
     answer:
-      "Yes. Daily forklift rental is available for factory shifting, machinery moving, container unstuffing and scheduled maintenance work, subject to unit availability and transport scheduling.",
-  },
-  {
-    question: "Is monthly forklift rental available?",
-    answer:
-      "Yes. Monthly forklift rental is available for ongoing factory, warehouse, manufacturing plant and industrial yard operations.",
+      "Yes. Daily and weekly forklift rental options suit factory shifting, machinery moving, container unstuffing and scheduled shutdown work, while monthly contracts suit ongoing warehouse and plant operations.",
   },
   {
     question: "What information is needed to recommend a suitable forklift?",

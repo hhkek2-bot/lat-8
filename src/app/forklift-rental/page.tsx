@@ -34,7 +34,7 @@ export default function ForkliftRentalPage() {
     <>
       <PageHeader
         title="Forklift Rental in Selangor (2T–23T)"
-        description="Full forklift fleet from 2 tonnes onward up to 23 tonnes—covering 2T–5T, 6T, 8T, 10T, 15T, 18T and 23T units for daily and monthly machinery shifting and moving across Selangor and the Klang Valley."
+        description="Full forklift fleet from 2 tonnes onward up to 23 tonnes—covering 2T–5T, 6T, 8T, 10T, 15T, 18T and 23T units for daily, weekly and monthly machinery shifting across Selangor and the Klang Valley."
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Forklift Rental" },
@@ -59,7 +59,7 @@ export default function ForkliftRentalPage() {
             ))}
           </div>
           <p className="text-[13px] font-medium text-slate-600">
-            Daily &amp; Monthly Rental · Transport Coordination Available
+            Daily, Weekly &amp; Monthly Rental · Transport Coordination Available
           </p>
         </div>
       </section>
@@ -69,7 +69,7 @@ export default function ForkliftRentalPage() {
           <div className="grid grid-cols-1 gap-8 border-b border-slate-200 pb-12 md:grid-cols-3">
             <div>
               <h2 className="font-display text-xl font-bold text-slate-950">
-                Daily &amp; Short-Term Shifting
+                Daily &amp; Weekly Shifting
               </h2>
               <p className="mt-2 text-[15px] leading-relaxed text-slate-700">
                 Suitable for factory machine shifting, equipment moving, container unstuffing and

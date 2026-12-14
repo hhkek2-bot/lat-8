@@ -52,19 +52,13 @@ export function PageHeader({
         </p>
 
         {contact && (
-          <div className="mt-7 flex flex-wrap items-center gap-5">
+          <div className="mt-7">
             <WhatsAppButton
               contact={contact}
               label={whatsappLabel ?? `Enquire on WhatsApp`}
               location={location}
               variant="primary"
             />
-            <a
-              href={contact.phoneHref}
-              className="text-[15px] font-semibold text-slate-200 underline underline-offset-4 hover:text-white tabular-nums"
-            >
-              Or call {contact.phoneDisplay}
-            </a>
           </div>
         )}
       </div>

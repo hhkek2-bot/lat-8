@@ -27,19 +27,13 @@ export function CtaBanner({
             {description}
           </p>
         </div>
-        <div className="flex flex-wrap items-center gap-5">
+        <div className="shrink-0">
           <WhatsAppButton
             contact={contact}
             label={whatsappLabel}
             location={location}
             variant="primary"
           />
-          <a
-            href={contact.phoneHref}
-            className="text-[15px] font-semibold text-slate-200 underline underline-offset-4 hover:text-white tabular-nums"
-          >
-            Call {contact.phoneDisplay}
-          </a>
         </div>
       </div>
     </section>

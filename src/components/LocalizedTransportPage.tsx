@@ -52,7 +52,7 @@ export function LocalizedTransportPage({ locale }: { locale: SupportedLocale }) 
             {tp.description}
           </p>
 
-          <div className="mt-7 flex flex-wrap items-center gap-5">
+          <div className="mt-7">
             <a
               href={t.whatsappTransportHref}
               target="_blank"
@@ -62,13 +62,6 @@ export function LocalizedTransportPage({ locale }: { locale: SupportedLocale }) 
               className="inline-flex items-center justify-center rounded-sm bg-[#DC251D] px-5 py-3 text-[15px] font-semibold text-white transition-colors hover:bg-red-700"
             >
               {tp.whatsappCta}
-            </a>
-            <a
-              href={CONTACTS.transportation.phoneHref}
-              data-ga-location={`transport_header_${locale}`}
-              className="text-[15px] font-semibold text-slate-200 underline underline-offset-4 hover:text-white tabular-nums"
-            >
-              {tp.callPrefix} {CONTACTS.transportation.phoneDisplay}
             </a>
           </div>
         </div>

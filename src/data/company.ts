@@ -98,7 +98,7 @@ export const CONTACTS: Record<ContactDepartmentKey, ContactPerson> = {
     whatsappMessage:
       "Hi Elias, I would like to enquire about forklift rental for shifting or moving. Could you assist me?",
     email: "eliasping72@lianann.com",
-    description: "Daily and monthly forklift rental from 2T to 23T.",
+    description: "Daily, weekly and monthly forklift rental from 2T to 23T.",
   },
   transportation: {
     id: "transportation",
@@ -174,9 +174,9 @@ export const COMPANY_STATS: CompanyStat[] = [
     detail: "From 2T onward up to 23T",
   },
   {
-    value: "Daily & Monthly",
+    value: "Daily, Weekly & Monthly",
     label: "Flexible Rental",
-    detail: "Short or long-term hire",
+    detail: "Short-term or contract hire",
   },
   {
     value: "Since 1948",

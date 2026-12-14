@@ -52,7 +52,7 @@ export const FORKLIFT_CATEGORIES: ForkliftCategory[] = [
       fuelType: "Diesel / Electric / LPG (confirmed per unit)",
       forkDimensions: "Standard & extended fork lengths available",
       equipmentDimensions: "Compact chassis width confirmed prior to dispatch",
-      rentalArrangements: "Daily & Monthly Rental",
+      rentalArrangements: "Daily, Weekly & Monthly Rental",
     },
     suitableApplications: [
       "Indoor warehouse shifting and palletised stock movement",
@@ -84,7 +84,7 @@ export const FORKLIFT_CATEGORIES: ForkliftCategory[] = [
       fuelType: "Diesel",
       forkDimensions: "Standard & long-fork options (confirmed to load)",
       equipmentDimensions: "Dimensions confirmed prior to site delivery",
-      rentalArrangements: "Daily & Monthly Rental",
+      rentalArrangements: "Daily, Weekly & Monthly Rental",
     },
     suitableApplications: [
       "Factory production line shifting and machinery positioning",
@@ -116,7 +116,7 @@ export const FORKLIFT_CATEGORIES: ForkliftCategory[] = [
       fuelType: "Diesel",
       forkDimensions: "Standard & extended fork options available",
       equipmentDimensions: "Dimensions confirmed prior to site delivery",
-      rentalArrangements: "Daily & Monthly Rental",
+      rentalArrangements: "Daily, Weekly & Monthly Rental",
     },
     suitableApplications: [
       "Factory machinery shifting and production equipment relocation",
@@ -148,7 +148,7 @@ export const FORKLIFT_CATEGORIES: ForkliftCategory[] = [
       fuelType: "Diesel",
       forkDimensions: "Standard & long-fork (up to 72\") options",
       equipmentDimensions: "Dimensions confirmed prior to low-bed mobilisation",
-      rentalArrangements: "Daily & Monthly Rental",
+      rentalArrangements: "Daily, Weekly & Monthly Rental",
     },
     suitableApplications: [
       "Full factory relocation and heavy machinery shifting",
@@ -180,7 +180,7 @@ export const FORKLIFT_CATEGORIES: ForkliftCategory[] = [
       fuelType: "Diesel",
       forkDimensions: "Heavy-section & long-fork options available",
       equipmentDimensions: "Dimensions confirmed prior to low-bed mobilisation",
-      rentalArrangements: "Daily & Monthly Rental",
+      rentalArrangements: "Daily, Weekly & Monthly Rental",
     },
     suitableApplications: [
       "Oversized production machinery and industrial plant shifting",
@@ -212,7 +212,7 @@ export const FORKLIFT_CATEGORIES: ForkliftCategory[] = [
       fuelType: "Diesel",
       forkDimensions: "Heavy-section & long-fork options available",
       equipmentDimensions: "Dimensions confirmed prior to low-bed mobilisation",
-      rentalArrangements: "Daily & Monthly Rental",
+      rentalArrangements: "Daily, Weekly & Monthly Rental",
     },
     suitableApplications: [
       "Extra-heavy factory machinery shifting and press installation",
@@ -244,7 +244,7 @@ export const FORKLIFT_CATEGORIES: ForkliftCategory[] = [
       fuelType: "Diesel",
       forkDimensions: "Extra-heavy section & long-fork options",
       equipmentDimensions: "Dimensions confirmed prior to low-bed mobilisation",
-      rentalArrangements: "Daily & Monthly Rental",
+      rentalArrangements: "Daily, Weekly & Monthly Rental",
     },
     suitableApplications: [
       "Heavy plant machinery shifting and complete production line moves",

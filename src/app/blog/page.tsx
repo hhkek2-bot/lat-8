@@ -55,8 +55,6 @@ export default function BlogIndexPage() {
           { label: "Home", href: "/" },
           { label: "Blog" },
         ]}
-        contact={CONTACTS.forklift}
-        whatsappLabel="Enquire With Our Team"
         location="blog_index_header"
       />
 

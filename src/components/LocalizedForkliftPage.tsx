@@ -3,7 +3,6 @@ import { ChevronRight } from "lucide-react";
 import { CtaBanner } from "@/components/CtaBanner";
 import { FaqSection } from "@/components/FaqSection";
 import { MediaSlot } from "@/components/MediaSlot";
-import { PhoneLink } from "@/components/ContactActions";
 import { CONTACTS, SERVICE_AREAS } from "@/data/company";
 import { buildBreadcrumbJsonLd, buildFaqJsonLd, buildServiceJsonLd } from "@/data/seo";
 import { localizedContent, type SupportedLocale } from "@/data/translations";
@@ -53,7 +52,7 @@ export function LocalizedForkliftPage({ locale }: { locale: SupportedLocale }) {
             {fp.description}
           </p>
 
-          <div className="mt-7 flex flex-wrap items-center gap-5">
+          <div className="mt-7">
             <a
               href={t.whatsappForkliftHref}
               target="_blank"
@@ -63,13 +62,6 @@ export function LocalizedForkliftPage({ locale }: { locale: SupportedLocale }) {
               className="inline-flex items-center justify-center rounded-sm bg-[#DC251D] px-5 py-3 text-[15px] font-semibold text-white transition-colors hover:bg-red-700"
             >
               {fp.whatsappCta}
-            </a>
-            <a
-              href={CONTACTS.forklift.phoneHref}
-              data-ga-location={`forklift_header_${locale}`}
-              className="text-[15px] font-semibold text-slate-200 underline underline-offset-4 hover:text-white tabular-nums"
-            >
-              {fp.callPrefix} {CONTACTS.forklift.phoneDisplay}
             </a>
           </div>
         </div>
@@ -191,7 +183,7 @@ export function LocalizedForkliftPage({ locale }: { locale: SupportedLocale }) {
                       {fp.selectionNote}
                     </p>
 
-                    <div className="mt-6 flex flex-wrap items-center gap-6 border-t border-slate-200 pt-4 text-[15px] font-semibold">
+                    <div className="mt-6 border-t border-slate-200 pt-4 text-[15px] font-semibold">
                       <a
                         href={unit.whatsappHref}
                         target="_blank"
@@ -201,12 +193,6 @@ export function LocalizedForkliftPage({ locale }: { locale: SupportedLocale }) {
                       >
                         {unit.enquireLabel} (WhatsApp)
                       </a>
-                      <PhoneLink
-                        contact={CONTACTS.forklift}
-                        location={`forklift_detail_${locale}_${unit.slug}`}
-                        label={CONTACTS.forklift.phoneDisplay}
-                        variant="inline"
-                      />
                     </div>
                   </div>
                 </div>

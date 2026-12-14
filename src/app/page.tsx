@@ -50,7 +50,7 @@ export default function HomePage() {
               Lift. Move. Store.
             </p>
 
-            <div className="mt-8 flex flex-wrap items-center gap-5">
+            <div className="mt-8 flex flex-wrap items-center gap-6">
               <Link
                 href="/contact-us/"
                 className="inline-flex items-center justify-center gap-2 rounded-sm bg-[#DC251D] px-6 py-3.5 text-[15px] font-bold text-white transition-colors hover:bg-red-700"
@@ -66,12 +66,6 @@ export default function HomePage() {
               >
                 <span>Visit Online Store</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </a>
-              <a
-                href="#our-services"
-                className="text-[15px] font-semibold text-slate-200 underline-offset-4 hover:text-white hover:underline"
-              >
-                Explore Services
               </a>
             </div>
           </div>
@@ -110,7 +104,7 @@ export default function HomePage() {
                 Our Forklift Fleet
               </h2>
               <p className="mt-2.5 text-base leading-relaxed text-slate-700 sm:text-[17px]">
-                Forklifts from 2T onward up to 23T for daily and monthly shifting and moving.
+                Forklifts from 2T onward up to 23T for daily, weekly and monthly shifting and moving.
               </p>
             </div>
             <Link

@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { buildWhatsAppHref, CONTACTS } from "@/data/company";
 import type { CoreService } from "@/data/services";
 import { MediaSlot } from "./MediaSlot";
 
@@ -10,9 +9,6 @@ interface ServiceCardProps {
 }
 
 export function ServiceCard({ service }: ServiceCardProps) {
-  const contact = CONTACTS[service.contactKey];
-  const whatsappHref = buildWhatsAppHref(contact);
-
   return (
     <article className="flex flex-col">
       <MediaSlot assetKey={service.mediaKey} aspectClassName="aspect-[4/3]" />
@@ -23,22 +19,14 @@ export function ServiceCard({ service }: ServiceCardProps) {
         <p className="mt-2 flex-1 text-base leading-relaxed text-slate-700">
           {service.shortDescription}
         </p>
-        <div className="mt-5 flex flex-wrap items-center gap-6 border-t border-slate-200 pt-3.5 text-[15px] font-semibold">
+        <div className="mt-5 border-t border-slate-200 pt-3.5 text-[15px] font-semibold">
           <Link
             href={service.href}
-            className="inline-flex items-center gap-1.5 text-slate-950 underline-offset-4 hover:text-red-700 hover:underline"
+            className="inline-flex items-center gap-1.5 text-slate-950 underline decoration-[#DC251D] underline-offset-4 hover:text-red-700"
           >
             <span>View {service.title}</span>
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </Link>
-          <a
-            href={whatsappHref}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-slate-800 underline decoration-[#DC251D] underline-offset-4 hover:text-red-700"
-          >
-            WhatsApp
-          </a>
         </div>
       </div>
     </article>

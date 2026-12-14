@@ -166,9 +166,9 @@ export const localizedContent: Record<SupportedLocale, LocalizedContent> = {
         "Sewa forklift 2T hingga 23T (6T, 8T, 10T, 15T, 18T, 23T), kerja alih mesin kilang, low loader, lori kren & stor di Selangor dan Lembah Klang.",
     },
     forkliftMeta: {
-      title: `Sewa Forklift Selangor (2T–23T) Harian & Bulanan | ${COMPANY_INFO.displayName}`,
+      title: `Sewa Forklift Selangor (2T–23T) Harian, Mingguan & Bulanan | ${COMPANY_INFO.displayName}`,
       description:
-        "Sewa forklift 2T–5T, 6T, 8T, 10T, 15T, 18T dan 23T untuk alih mesin dan pindah kilang di Shah Alam, Klang, Subang, Puchong & seluruh Selangor.",
+        "Sewa forklift 2T–5T, 6T, 8T, 10T, 15T, 18T dan 23T harian, mingguan atau bulanan di Shah Alam, Klang, Subang & seluruh Selangor.",
     },
     transportMeta: {
       title: `Pengangkutan Low Loader, Trailer & Lori Kren Selangor | ${COMPANY_INFO.displayName}`,
@@ -187,7 +187,7 @@ export const localizedContent: Record<SupportedLocale, LocalizedContent> = {
     stats: [
       { value: "100+", label: "Unit Armada", detail: "Sedia untuk tugas industri" },
       { value: "2T–23T", label: "Kapasiti Forklift", detail: "Dari 2T hingga 23T" },
-      { value: "Harian & Bulanan", label: "Sewaan Fleksibel", detail: "Jangka pendek atau panjang" },
+      { value: "Harian, Mingguan & Bulanan", label: "Sewaan Fleksibel", detail: "Sewaan harian, mingguan atau kontrak" },
       { value: "Sejak 1948", label: "Pengalaman Kukuh", detail: "Hampir 80 tahun di Selangor" },
     ],
     servicesSection: {
@@ -198,7 +198,7 @@ export const localizedContent: Record<SupportedLocale, LocalizedContent> = {
           id: "forklift-rental",
           title: "Sewa Forklift (2T–23T)",
           description:
-            "Forklift 2T hingga 23T untuk sewaan harian dan bulanan, kerja alih mesin (machinery shifting) dan operasi kilang.",
+            "Forklift 2T hingga 23T untuk sewaan harian, mingguan dan bulanan, kerja alih mesin (machinery shifting) dan operasi kilang.",
           href: "/ms/forklift-rental/",
           linkLabel: "Lihat Sewa Forklift",
           mediaKey: "serviceForklift",
@@ -237,7 +237,7 @@ export const localizedContent: Record<SupportedLocale, LocalizedContent> = {
     },
     fleetSection: {
       heading: "Armada Forklift Kami (2T–23T)",
-      subtitle: "Pilihan forklift dari 2 tan hingga 23 tan untuk sewaan harian dan bulanan.",
+      subtitle: "Pilihan forklift dari 2 tan hingga 23 tan untuk sewaan harian, mingguan dan bulanan.",
       viewAllLabel: "Spesifikasi Penuh",
       specsLabel: "Spesifikasi",
     },
@@ -254,7 +254,7 @@ export const localizedContent: Record<SupportedLocale, LocalizedContent> = {
         model: "Model Kompak & Standard 2T–5T",
         loadCentre: "500 mm – 600 mm",
         fuelType: "Diesel / Elektrik / LPG",
-        rentalTerms: "Sewaan Harian & Bulanan",
+        rentalTerms: "Sewaan Harian, Mingguan & Bulanan",
         applications: [
           "Kerja susun atur gudang dan alih palet dalam kilang",
           "Masuk kontena menggunakan tiang mast rendah (low-clearance)",
@@ -276,7 +276,7 @@ export const localizedContent: Record<SupportedLocale, LocalizedContent> = {
         model: "Siri Heavy-Duty 6 Tan",
         loadCentre: "600 mm",
         fuelType: "Diesel",
-        rentalTerms: "Sewaan Harian & Bulanan",
+        rentalTerms: "Sewaan Harian, Mingguan & Bulanan",
         applications: [
           "Alih barisan mesin pengeluaran kilang",
           "Angkat peti mesin berat dan bahan pembungkusan industri",
@@ -298,7 +298,7 @@ export const localizedContent: Record<SupportedLocale, LocalizedContent> = {
         model: "Siri Yard Berat 7T–8T",
         loadCentre: "600 mm",
         fuelType: "Diesel",
-        rentalTerms: "Sewaan Harian & Bulanan",
+        rentalTerms: "Sewaan Harian, Mingguan & Bulanan",
         applications: [
           "Pemindahan mesin pengeluaran dan pemasangan peralatan kilang",
           "Mengangkat acuan (mould) serta komponen pembuatan berat",
@@ -320,7 +320,7 @@ export const localizedContent: Record<SupportedLocale, LocalizedContent> = {
         model: "FD100Z / FD100Z8",
         loadCentre: "600 mm",
         fuelType: "Diesel",
-        rentalTerms: "Sewaan Harian & Bulanan",
+        rentalTerms: "Sewaan Harian, Mingguan & Bulanan",
         applications: [
           "Projek pindah kilang penuh dan alih mesin berat",
           "Mesin CNC, mesin suntikan plastik dan transformer elektrik",
@@ -342,7 +342,7 @@ export const localizedContent: Record<SupportedLocale, LocalizedContent> = {
         model: "FD150S-3",
         loadCentre: "600 mm – 900 mm",
         fuelType: "Diesel",
-        rentalTerms: "Sewaan Harian & Bulanan",
+        rentalTerms: "Sewaan Harian, Mingguan & Bulanan",
         applications: [
           "Pemindahan mesin loji pengeluaran bersaiz besar",
           "Penempatan generator berat, pemampat (compressor) & chiller",
@@ -364,7 +364,7 @@ export const localizedContent: Record<SupportedLocale, LocalizedContent> = {
         model: "Hyster H16.00XL / Komatsu FD160E-6",
         loadCentre: "900 mm – 1,200 mm",
         fuelType: "Diesel",
-        rentalTerms: "Sewaan Harian & Bulanan",
+        rentalTerms: "Sewaan Harian, Mingguan & Bulanan",
         applications: [
           "Pemindahan mesin press kilang dan peralatan berat",
           "Beban berpusat panjang di mana forklift 15T tidak mencukupi",
@@ -386,7 +386,7 @@ export const localizedContent: Record<SupportedLocale, LocalizedContent> = {
         model: "FD230-2",
         loadCentre: "900 mm – 1,200 mm",
         fuelType: "Diesel",
-        rentalTerms: "Sewaan Harian & Bulanan",
+        rentalTerms: "Sewaan Harian, Mingguan & Bulanan",
         applications: [
           "Alih mesin loji berat dan pemindahan barisan pengeluaran lengkap",
           "Mesin press ekstra berat, dandang (boiler) dan vesel industri",
@@ -421,14 +421,14 @@ export const localizedContent: Record<SupportedLocale, LocalizedContent> = {
       breadcrumbCurrent: "Sewa Forklift (2T–23T)",
       h1: "Sewa Forklift di Selangor (2T–23T)",
       description:
-        "Armada penuh forklift dari 2 tan hingga 23 tan (2T–5T, 6T, 8T, 10T, 15T, 18T & 23T) untuk sewaan harian atau bulanan, alih mesin dan pindah kilang di Selangor dan Lembah Klang.",
+        "Armada penuh forklift dari 2 tan hingga 23 tan (2T–5T, 6T, 8T, 10T, 15T, 18T & 23T) untuk sewaan harian, mingguan atau bulanan di Selangor dan Lembah Klang.",
       whatsappCta: "Tanya Sewa Forklift di WhatsApp",
       callPrefix: "Atau telefon",
       jumpToLabel: "Pilih Kapasiti:",
-      termsBadge: "Sewaan Harian & Bulanan · Pengangkutan Low Loader Disediakan",
+      termsBadge: "Sewaan Harian, Mingguan & Bulanan · Pengangkutan Low Loader Disediakan",
       highlights: [
         {
-          title: "Sewaan Harian & Kerja Alih Mesin",
+          title: "Sewaan Harian & Mingguan",
           body: "Sesuai untuk kerja alih mesin kilang, buka kontena, pindah tapak dan penyelenggaraan berjadual.",
         },
         {
@@ -460,9 +460,9 @@ export const localizedContent: Record<SupportedLocale, LocalizedContent> = {
             "Kami menyediakan forklift dari 2 tan hingga 23 tan termasuk kelas 2T–5T, 6T, 8T, 10T, 15T, 18T dan 23T daripada armada melebihi 100 unit.",
         },
         {
-          question: "Bolehkah saya sewa forklift secara harian atau bulanan?",
+          question: "Bolehkah saya sewa forklift secara harian, mingguan atau bulanan?",
           answer:
-            "Ya. Sewaan harian disediakan untuk kerja alih mesin atau pindah kilang jangka pendek, manakala sewaan bulanan sesuai untuk operasi kilang berterusan.",
+            "Ya. Sewaan harian dan mingguan disediakan untuk kerja alih mesin atau pindah kilang jangka pendek, manakala sewaan bulanan sesuai untuk operasi kilang berterusan.",
         },
         {
           question: "Apakah maklumat yang diperlukan untuk mengesyorkan forklift sesuai?",
@@ -571,9 +571,9 @@ export const localizedContent: Record<SupportedLocale, LocalizedContent> = {
         "1948 年创立于巴生，现设于莎阿南 Seksyen 36。提供 2T 至 23T 叉车出租（6T/8T/10T/15T/18T/23T）、搬厂移机、低平板拖车、吊秤罗里及机械仓储服务。",
     },
     forkliftMeta: {
-      title: `雪兰莪 2T–23T 重型叉车出租（日租/月租）| ${COMPANY_INFO.displayName}`,
+      title: `雪兰莪 2T–23T 重型叉车出租（日租/周租/月租）| ${COMPANY_INFO.displayName}`,
       description:
-        "出租 2T–5T、6T、8T、10T、15T、18T 与 23T 叉车，专精莎阿南、巴生、梳邦、蒲种及巴生谷工厂移机、机器装卸与重型叉车日租月租。",
+        "出租 2T–5T、6T、8T、10T、15T、18T 与 23T 叉车，专精莎阿南、巴生、梳邦、蒲种及巴生谷工厂移机、机器装卸与重型叉车日租、周租及月租。",
     },
     transportMeta: {
       title: `雪兰莪低平板拖车（Low Loader）与吊秤罗里运输 | ${COMPANY_INFO.displayName}`,
@@ -592,7 +592,7 @@ export const localizedContent: Record<SupportedLocale, LocalizedContent> = {
     stats: [
       { value: "100+", label: "车队规模", detail: "随时调派工业作业" },
       { value: "2T–23T", label: "叉车吨位", detail: "涵盖 2 吨至 23 吨" },
-      { value: "日租 & 月租", label: "弹性租期", detail: "支持短期移机或长期厂租" },
+      { value: "日租 · 周租 · 月租", label: "弹性租期", detail: "支持短期移机、周租或长期厂租" },
       { value: "1948 年创立", label: "老字号信誉", detail: "深耕雪兰莪近八十年" },
     ],
     servicesSection: {
@@ -603,7 +603,7 @@ export const localizedContent: Record<SupportedLocale, LocalizedContent> = {
           id: "forklift-rental",
           title: "重型叉车出租 (2T–23T)",
           description:
-            "2T 至 23T 全系列叉车日租与月租，专注工厂移机（Machinery Shifting）、机器定位与厂房搬迁。",
+            "2T 至 23T 全系列叉车日租、周租与月租，专注工厂移机（Machinery Shifting）、机器定位与厂房搬迁。",
           href: "/zh/forklift-rental/",
           linkLabel: "查看叉车出租",
           mediaKey: "serviceForklift",
@@ -636,7 +636,7 @@ export const localizedContent: Record<SupportedLocale, LocalizedContent> = {
     },
     fleetSection: {
       heading: "重型叉车车队 (2T–23T)",
-      subtitle: "提供 2 吨至 23 吨叉车，支持按日移机与按月驻厂租赁。",
+      subtitle: "提供 2 吨至 23 吨叉车，支持按日移机、按周项目及按月驻厂租赁。",
       viewAllLabel: "查看全部规格",
       specsLabel: "查看规格",
     },
@@ -653,7 +653,7 @@ export const localizedContent: Record<SupportedLocale, LocalizedContent> = {
         model: "2T–5T 紧凑与标准型（按现场匹配）",
         loadCentre: "500 mm – 600 mm",
         fuelType: "柴油 / 电动 / LPG",
-        rentalTerms: "日租 & 月租",
+        rentalTerms: "日租 · 周租 · 月租",
         applications: [
           "室内仓库栈板搬运与厂内设备调整",
           "配低门架进入集装箱装卸重货",
@@ -675,7 +675,7 @@ export const localizedContent: Record<SupportedLocale, LocalizedContent> = {
         model: "6 吨重型工业系列",
         loadCentre: "600 mm",
         fuelType: "柴油",
-        rentalTerms: "日租 & 月租",
+        rentalTerms: "日租 · 周租 · 月租",
         applications: [
           "工厂生产线设备移机与就位",
           "木箱包装机器与大宗工业材料装卸",
@@ -697,7 +697,7 @@ export const localizedContent: Record<SupportedLocale, LocalizedContent> = {
         model: "7T–8T 重型作业系列",
         loadCentre: "600 mm",
         fuelType: "柴油",
-        rentalTerms: "日租 & 月租",
+        rentalTerms: "日租 · 周租 · 月租",
         applications: [
           "工厂机械移机与生产设备搬迁定位",
           "工业模具与重型制造业零部件吊运",
@@ -719,7 +719,7 @@ export const localizedContent: Record<SupportedLocale, LocalizedContent> = {
         model: "FD100Z / FD100Z8",
         loadCentre: "600 mm",
         fuelType: "柴油",
-        rentalTerms: "日租 & 月租",
+        rentalTerms: "日租 · 周租 · 月租",
         applications: [
           "整厂搬迁与重型机器定位安装",
           "CNC 加工中心、注塑机及变压器移位",
@@ -741,7 +741,7 @@ export const localizedContent: Record<SupportedLocale, LocalizedContent> = {
         model: "FD150S-3",
         loadCentre: "600 mm – 900 mm",
         fuelType: "柴油",
-        rentalTerms: "日租 & 月租",
+        rentalTerms: "日租 · 周租 · 月租",
         applications: [
           "超大型生产设备及工业机组移机",
           "重型发电机组、空压机及冷水机组就位",
@@ -763,7 +763,7 @@ export const localizedContent: Record<SupportedLocale, LocalizedContent> = {
         model: "Hyster H16.00XL / Komatsu FD160E-6",
         loadCentre: "900 mm – 1,200 mm",
         fuelType: "柴油",
-        rentalTerms: "日租 & 月租",
+        rentalTerms: "日租 · 周租 · 月租",
         applications: [
           "重型冲压机及大型厂房主力设备移位",
           "大尺寸、长载荷中心（900–1200mm）机器搬运",
@@ -785,7 +785,7 @@ export const localizedContent: Record<SupportedLocale, LocalizedContent> = {
         model: "FD230-2",
         loadCentre: "900 mm – 1,200 mm",
         fuelType: "柴油",
-        rentalTerms: "日租 & 月租",
+        rentalTerms: "日租 · 周租 · 月租",
         applications: [
           "整条重型生产线及核心大型机组搬迁",
           "超重冲床、工业锅炉、变压器及压力容器吊装",
@@ -820,15 +820,15 @@ export const localizedContent: Record<SupportedLocale, LocalizedContent> = {
       breadcrumbCurrent: "叉车出租 (2T–23T)",
       h1: "雪兰莪重型叉车出租 (2T–23T)",
       description:
-        "提供 2 吨至 23 吨全系列叉车（2T–5T、6T、8T、10T、15T、18T 与 23T），支持雪兰莪及巴生谷工厂移机、机器装卸、日租与月租。",
+        "提供 2 吨至 23 吨全系列叉车（2T–5T、6T、8T、10T、15T、18T 与 23T），支持雪兰莪及巴生谷工厂移机、机器装卸、日租、周租与月租。",
       whatsappCta: "WhatsApp 询问叉车出租",
       callPrefix: "或致电",
       jumpToLabel: "快速跳转：",
-      termsBadge: "支持日租 & 月租 · 可安排低平板拖车往返派送",
+      termsBadge: "支持日租、周租 & 月租 · 可安排低平板拖车往返派送",
       highlights: [
         {
-          title: "按日移机与短期吊装",
-          body: "适合单日工厂移机、集装箱拆柜、重机安装与厂房停机检修。",
+          title: "按日与按周项目租用",
+          body: "适合工厂移机、集装箱拆柜、重机安装与单周或数日厂房检修。",
         },
         {
           title: "按月驻厂长期租赁",
@@ -859,9 +859,9 @@ export const localizedContent: Record<SupportedLocale, LocalizedContent> = {
             "我们车队拥有 100 多台运营设备，涵盖 2T–5T 紧凑/标准叉车，以及 6T、8T、10T、15T、18T 和 23T 重型柴油叉车。",
         },
         {
-          question: "可以按天租用还是必须按月签合同？",
+          question: "可以按天、按周或按月租用吗？",
           answer:
-            "两者皆可。按日租用适合移机、搬厂与拆柜；按月租赁适合制造业工厂和仓储中心长期作业。",
+            "都可以。按日与按周租用适合移机、搬厂与拆柜；按月租赁适合制造业工厂和仓储中心长期作业。",
         },
         {
           question: "询价前需要准备哪些机器资料？",

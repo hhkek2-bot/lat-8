@@ -56,7 +56,7 @@ export const PAGE_SEO: Record<PageKey, PageSEOConfig> = {
     path: "/forklift-rental/",
     title: `Forklift Rental in Selangor (2T–23T) | ${COMPANY_INFO.displayName}`,
     description:
-      "Rent 2T–23T forklifts (2T–5T, 6T, 8T, 10T, 15T, 18T, 23T) for daily or monthly machinery shifting in Shah Alam, Klang, Subang, Puchong & Selangor.",
+      "Rent 2T–23T forklifts (2T–5T, 6T, 8T, 10T, 15T, 18T, 23T) for daily, weekly or monthly machinery shifting in Shah Alam, Klang, Subang & Selangor.",
     keywords: [
       "forklift rental Selangor",
       "forklift rental Shah Alam",
@@ -70,6 +70,7 @@ export const PAGE_SEO: Record<PageKey, PageSEOConfig> = {
       "23 ton forklift rental",
       "machinery shifting forklift Selangor",
       "daily forklift rental",
+      "weekly forklift rental",
       "monthly forklift rental",
     ],
     hreflangBase: "forklift-rental",
@@ -259,7 +260,7 @@ export function buildOrganizationJsonLd() {
     knowsAbout: [
       "Forklift Rental (2T–23T)",
       "Machinery Shifting and Factory Moving",
-      "Daily and Monthly Forklift Rental",
+      "Daily, Weekly and Monthly Forklift Rental",
       "Trailer and Low-Bed Trailer Transportation",
       "Truck With Crane (TWC) Haulage",
       "Industrial Machinery Storage and Warehousing",

@@ -51,7 +51,7 @@ export function LocalizedLandingPage({ locale }: { locale: SupportedLocale }) {
               {t.hero.tagline}
             </p>
 
-            <div className="mt-8 flex flex-wrap items-center gap-5">
+            <div className="mt-8 flex flex-wrap items-center gap-6">
               <a
                 href={t.whatsappForkliftHref}
                 target="_blank"
@@ -72,12 +72,6 @@ export function LocalizedLandingPage({ locale }: { locale: SupportedLocale }) {
               >
                 <span>{t.hero.storeCta}</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </a>
-              <a
-                href="#our-services"
-                className="text-[15px] font-semibold text-slate-200 underline-offset-4 hover:text-white hover:underline"
-              >
-                {t.hero.secondaryCta}
               </a>
             </div>
           </div>
@@ -124,23 +118,14 @@ export function LocalizedLandingPage({ locale }: { locale: SupportedLocale }) {
                   <p className="mt-2 flex-1 text-base leading-relaxed text-slate-700">
                     {service.description}
                   </p>
-                  <div className="mt-5 flex flex-wrap items-center gap-6 border-t border-slate-200 pt-3.5 text-[15px] font-semibold">
+                  <div className="mt-5 border-t border-slate-200 pt-3.5 text-[15px] font-semibold">
                     <Link
                       href={service.href}
-                      className="inline-flex items-center gap-1.5 text-slate-950 underline-offset-4 hover:text-red-700 hover:underline"
+                      className="inline-flex items-center gap-1.5 text-slate-950 underline decoration-[#DC251D] underline-offset-4 hover:text-red-700"
                     >
                       <span>{service.linkLabel}</span>
                       <ArrowRight className="h-4 w-4" aria-hidden="true" />
                     </Link>
-                    <a
-                      href={service.whatsappHref}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      data-ga-location={`home_service_${locale}`}
-                      className="text-slate-800 underline decoration-[#DC251D] underline-offset-4 hover:text-red-700"
-                    >
-                      {service.whatsappLabel}
-                    </a>
                   </div>
                 </div>
               </article>
@@ -189,22 +174,13 @@ export function LocalizedLandingPage({ locale }: { locale: SupportedLocale }) {
                   <p className="mt-2 flex-1 text-[15px] leading-relaxed text-slate-700">
                     {unit.summary}
                   </p>
-                  <div className="mt-4 flex items-center gap-5 border-t border-slate-200 pt-3.5 text-[15px] font-semibold">
-                    <a
-                      href={unit.whatsappHref}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      data-ga-location={`home_fleet_${locale}`}
-                      data-ga-department="Forklift Rental"
-                      className="text-slate-950 underline decoration-[#DC251D] underline-offset-4 hover:text-red-700"
-                    >
-                      {unit.enquireLabel}
-                    </a>
+                  <div className="mt-4 border-t border-slate-200 pt-3.5 text-[15px] font-semibold">
                     <Link
                       href={`${t.forkliftPath}#${unit.slug}`}
-                      className="text-slate-700 underline-offset-4 hover:text-slate-950 hover:underline"
+                      className="inline-flex items-center gap-1.5 text-slate-950 underline decoration-[#DC251D] underline-offset-4 hover:text-red-700"
                     >
-                      {t.fleetSection.specsLabel}
+                      <span>{t.fleetSection.specsLabel} ({unit.tonnageLabel})</span>
+                      <ArrowRight className="h-4 w-4" aria-hidden="true" />
                     </Link>
                   </div>
                 </div>

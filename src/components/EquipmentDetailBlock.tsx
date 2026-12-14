@@ -1,7 +1,6 @@
 import { CONTACTS } from "@/data/company";
 import type { ForkliftCategory } from "@/data/equipment";
 import { MediaSlot } from "./MediaSlot";
-import { PhoneLink } from "./ContactActions";
 
 interface EquipmentDetailBlockProps {
   unit: ForkliftCategory;
@@ -89,21 +88,17 @@ export function EquipmentDetailBlock({ unit }: EquipmentDetailBlockProps) {
             <strong className="text-slate-950">Sizing Note:</strong> {unit.notes}
           </p>
 
-          <div className="mt-6 flex flex-wrap items-center gap-6 border-t border-slate-200 pt-4 text-[15px] font-semibold">
+          <div className="mt-6 border-t border-slate-200 pt-4 text-[15px] font-semibold">
             <a
               href={`https://wa.me/${contact.whatsappNumber}?text=${encodeURIComponent(unit.whatsappPreset)}`}
               target="_blank"
               rel="noopener noreferrer"
+              data-ga-location={`forklift_detail_${unit.slug}`}
+              data-ga-department={contact.department}
               className="text-slate-950 underline decoration-[#DC251D] underline-offset-4 hover:text-red-700"
             >
               Enquire About {unit.title} on WhatsApp
             </a>
-            <PhoneLink
-              contact={contact}
-              location={`forklift_detail_${unit.slug}`}
-              label={`Call ${contact.phoneDisplay}`}
-              variant="inline"
-            />
           </div>
         </div>
       </div>
