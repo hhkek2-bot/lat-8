@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Mail, MapPin, Clock, Phone, Globe, Printer, MessageCircle } from "lucide-react";
 import { buildWhatsAppHref, COMPANY_INFO, CONTACTS, MAIN_NAVIGATION } from "@/data/company";
+import { FooterLanguageSwitcher } from "./FooterLanguageSwitcher";
 
 export function Footer() {
   const currentYear = 2026;
@@ -57,19 +58,6 @@ export function Footer() {
                 </li>
               ))}
             </ul>
-            <p className="mt-5 flex flex-wrap items-center gap-2.5 text-xs font-medium text-slate-300">
-              <Link href="/" className="hover:text-white">
-                English
-              </Link>
-              <span aria-hidden="true">&middot;</span>
-              <Link href="/ms/" className="hover:text-white">
-                Bahasa Malaysia
-              </Link>
-              <span aria-hidden="true">&middot;</span>
-              <Link href="/zh/" className="hover:text-white">
-                中文
-              </Link>
-            </p>
           </div>
 
           <div>
@@ -218,7 +206,8 @@ export function Footer() {
             &copy; {currentYear} {COMPANY_INFO.legalName} ({COMPANY_INFO.registrationNo}). All
             rights reserved.
           </p>
-          <div className="flex flex-wrap items-center gap-5">
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+            <FooterLanguageSwitcher />
             <Link href="/forklift-rental/" className="hover:text-white">
               2T–23T Forklift Fleet
             </Link>
